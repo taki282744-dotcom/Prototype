@@ -173,6 +173,34 @@ canvas#gameCanvas{display:block;width:100%;height:100%;cursor:pointer;touch-acti
 .garden-btn-bar{display:grid;grid-template-columns:1fr 1.2fr 1fr;gap:8px}
 .toast{position:absolute;bottom:calc(env(safe-area-inset-bottom,0px) + 18px);left:50%;transform:translateX(-50%);z-index:60;background:rgba(15,23,42,.95);border:1px solid rgba(250,204,21,.6);color:#fef08a;font-size:12px;font-weight:800;padding:8px 14px;border-radius:999px;white-space:nowrap;pointer-events:none;opacity:0;transition:opacity .2s ease}
 .toast.show{opacity:1}
+
+#screen-menu.menu-scenic{background:linear-gradient(180deg,rgba(7,11,22,.42) 0%,rgba(7,11,22,.02) 34%,rgba(7,11,22,.08) 58%,rgba(7,11,22,.82) 100%);backdrop-filter:none;-webkit-backdrop-filter:none;pointer-events:none;flex-direction:column;justify-content:space-between;align-items:center;padding:calc(env(safe-area-inset-top,0px) + 52px) 14px calc(env(safe-area-inset-bottom,0px) + 14px)}
+.menu-top-hero{width:100%;max-width:400px;text-align:center;pointer-events:auto;display:flex;flex-direction:column;align-items:center}
+.menu-title-crest{font-size:10px;font-weight:900;letter-spacing:2.4px;text-transform:uppercase;color:#fef08a;text-shadow:0 2px 8px rgba(0,0,0,.6);margin-bottom:2px;opacity:.92}
+.logo-title.scenic{font-size:36px;letter-spacing:.5px;line-height:1.02;background:linear-gradient(180deg,#ffffff 0%,#fef9c3 42%,#fb923c 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 3px 0 rgba(15,23,42,.72)) drop-shadow(0 0 22px rgba(254,240,138,.42));margin-bottom:4px}
+.menu-pill-strip{display:flex;align-items:center;justify-content:center;gap:6px;flex-wrap:wrap;margin-top:4px}
+.mini-glass-pill{display:inline-flex;align-items:center;gap:4px;padding:4px 10px;border-radius:999px;background:rgba(15,23,42,.56);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.24);font-size:11px;font-weight:800;color:#f8fafc;box-shadow:0 4px 12px rgba(0,0,0,.25)}
+.mini-glass-pill.quest-btn{cursor:pointer;border-color:rgba(125,211,252,.55);color:#bae6fd;transition:transform .1s ease}
+.mini-glass-pill.quest-btn:active{transform:scale(.94)}
+.menu-quests-drawer{width:100%;max-width:392px;margin-top:7px;background:rgba(15,23,42,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(125,211,252,.35);border-radius:16px;padding:8px 10px;box-shadow:0 12px 30px rgba(0,0,0,.45)}
+.menu-stage-hint{pointer-events:none;font-size:10.5px;font-weight:800;letter-spacing:.6px;color:rgba(255,255,255,.88);text-shadow:0 2px 8px rgba(0,0,0,.75);background:rgba(15,23,42,.36);border:1px solid rgba(255,255,255,.18);padding:3px 11px;border-radius:999px;animation:floatSoft 2.6s ease-in-out infinite}
+@keyframes floatSoft{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+.menu-bottom-dock{width:100%;max-width:400px;pointer-events:auto;display:flex;flex-direction:column;gap:9px}
+.glass-bird-bar{background:linear-gradient(135deg,rgba(15,23,42,.78),rgba(30,41,59,.72));backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1.5px solid rgba(255,255,255,.22);border-radius:20px;padding:9px 11px;box-shadow:0 14px 36px rgba(0,0,0,.45);display:flex;align-items:center;gap:10px;text-align:left}
+.btn-soar-hero{position:relative;overflow:hidden;padding:14px 16px;font-size:16px;letter-spacing:.8px;border-radius:18px;background:linear-gradient(135deg,#38bdf8 0%,#0284c7 55%,#2563eb 100%);box-shadow:0 5px 0 #075985,0 12px 28px rgba(56,189,248,.42);border:1.5px solid rgba(255,255,255,.45)}
+.btn-soar-hero::after{content:"";position:absolute;top:-50%;left:-60%;width:45%;height:200%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.38),transparent);transform:rotate(22deg);animation:shimmerSweep 3.2s ease-in-out infinite}
+@keyframes shimmerSweep{0%,62%{left:-60%}100%{left:135%}}
+.dock-grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:7px}
+.dock-tile{position:relative;border:1px solid rgba(255,255,255,.2);border-radius:15px;padding:8px 4px;background:rgba(15,23,42,.74);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:#f8fafc;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;transition:transform .1s ease,border-color .15s ease;box-shadow:0 6px 16px rgba(0,0,0,.32)}
+.dock-tile:active{transform:scale(.93)}
+.dock-tile .dt-ico{font-size:20px;line-height:1}
+.dock-tile .dt-lbl{font-size:9.8px;font-weight:900;letter-spacing:.2px;color:#e2e8f0}
+.dock-tile.t-garden{border-color:rgba(52,211,153,.45);background:linear-gradient(180deg,rgba(16,185,129,.22),rgba(15,23,42,.82))}
+.dock-tile.t-nest{border-color:rgba(192,132,252,.48);background:linear-gradient(180deg,rgba(168,85,247,.24),rgba(15,23,42,.82))}
+.dock-tile.t-shop{border-color:rgba(251,191,36,.48);background:linear-gradient(180deg,rgba(245,158,11,.22),rgba(15,23,42,.82))}
+.dock-tile.t-upg{border-color:rgba(251,113,133,.48);background:linear-gradient(180deg,rgba(244,63,94,.22),rgba(15,23,42,.82))}
+.dock-dot{position:absolute;top:-5px;right:-4px;background:#fde047;color:#0f172a;font-size:8px;font-weight:900;padding:2px 5px;border-radius:999px;box-shadow:0 2px 8px rgba(0,0,0,.5)}
+
 </style>
 </head>
 <body>
@@ -236,22 +264,30 @@ canvas#gameCanvas{display:block;width:100%;height:100%;cursor:pointer;touch-acti
 </div>
 </div>
 </div>
-<div id="screen-menu" class="overlay">
-<div class="card card-scroll">
-<div class="logo-title">SKYWARD WINGS</div>
-<div class="subtitle">Realistic Anime Flight • Mythical Birds • 4 Bosses • Living Garden</div>
-<div class="stats-grid">
-<div class="stat-box"><div class="stat-label">Best</div><div class="stat-val" id="menu-best">0</div></div>
-<div class="stat-box"><div class="stat-label">Coins</div><div class="stat-val" style="color:#fde047" id="menu-coins">0</div></div>
-<div class="stat-box"><div class="stat-label">Birds</div><div class="stat-val" style="color:#86efac" id="menu-birds">1</div></div>
+<div id="screen-menu" class="overlay menu-scenic">
+<div class="menu-top-hero">
+<div class="menu-title-crest">✦ ANIME SKY ODYSSEY ✦</div>
+<div class="logo-title scenic">SKYWARD WINGS</div>
+<div class="menu-pill-strip">
+<div class="mini-glass-pill">🏆 Best <span id="menu-best" style="color:#38bdf8">0</span></div>
+<div class="mini-glass-pill">🪙 <span id="menu-coins" style="color:#fde047">0</span></div>
+<div class="mini-glass-pill">🕊️ <span id="menu-birds" style="color:#86efac">1</span></div>
+<button class="mini-glass-pill quest-btn" id="btn-menu-quests">📜 Quests ▾</button>
 </div>
-<div class="equipped-card">
+<div class="menu-quests-drawer hidden" id="menu-quests-drawer">
+<div id="menu-quests"></div>
+</div>
+</div>
+<div class="menu-stage-hint" id="menu-stage-hint">✨ Tap your bird in the sky! ✨</div>
+<div class="menu-bottom-dock">
+<div class="glass-bird-bar">
 <div class="eq-portrait" id="eq-portrait"></div>
 <div class="eq-body">
 <div class="eq-head">
 <span class="eq-name" id="eq-bird-name">Sky Swallow</span>
 <span class="tier-badge tb-common" id="eq-bird-tier">COMMON</span>
 </div>
+<div style="font-size:9.5px;color:#bbf7d0;font-weight:800;margin-bottom:4px;" id="eq-bird-passive">SPD 1.0× • Balanced Flight</div>
 <div class="eq-skills">
 <div class="eq-skill-box">
 <div class="eq-skill-title" id="eq-s1-title">🌬️ Gust Cyclone</div>
@@ -264,22 +300,12 @@ canvas#gameCanvas{display:block;width:100%;height:100%;cursor:pointer;touch-acti
 </div>
 </div>
 </div>
-<div class="quests-box" id="menu-quests"></div>
-<div class="btn-stack">
-<button class="btn btn-primary" id="btn-play">▶ SOAR INTO THE SKY</button>
-<div class="btn-row">
-<button class="btn btn-emerald" id="btn-garden">🌿 GARDEN</button>
-<button class="btn btn-purple" id="btn-nest">🥚 NEST <span id="menu-nest-badge" class="nest-badge hidden">READY!</span></button>
-</div>
-<div class="btn-row">
-<button class="btn btn-amber" id="btn-shop">🛒 BIRDS &amp; SHOP</button>
-<button class="btn btn-rose" id="btn-upgrades">⬆️ UPGRADES</button>
-</div>
-</div>
-<div class="orb-legend">
-• <strong>Mythical &amp; Legendary Awakening (Score 30+):</strong> Evolve into radiant multi-winged Sovereign Forms!<br />
-• <strong>4 Challenging Sky Bosses:</strong> Sky-Roc, Clockwork Seraph, Abyssal Kraken &amp; Volcanic Wyvern (2 Phases!)<br />
-• <strong>Sky Garden &amp; Visual Breeding:</strong> Watch your birds rest &amp; fly, decorate your sanctuary &amp; breed unique hybrids!
+<button class="btn btn-soar-hero" id="btn-play">▶ SOAR INTO THE SKY</button>
+<div class="dock-grid-4">
+<button class="dock-tile t-garden" id="btn-garden"><span class="dt-ico">🌿</span><span class="dt-lbl">Garden</span></button>
+<button class="dock-tile t-nest" id="btn-nest"><span class="dt-ico">🥚</span><span class="dt-lbl">Nest</span><span id="menu-nest-badge" class="dock-dot hidden">READY!</span></button>
+<button class="dock-tile t-shop" id="btn-shop"><span class="dt-ico">🕊️</span><span class="dt-lbl">Birds</span></button>
+<button class="dock-tile t-upg" id="btn-upgrades"><span class="dt-ico">⬆️</span><span class="dt-lbl">Upgrades</span></button>
 </div>
 </div>
 </div>
@@ -290,12 +316,12 @@ canvas#gameCanvas{display:block;width:100%;height:100%;cursor:pointer;touch-acti
 <div class="coin-badge">🪙 <span id="shop-coins">0</span></div>
 </div>
 <div class="tabs">
-<button class="tab-btn active" id="tab-skins">🕊️ BIRDS (16)</button>
+<button class="tab-btn active" id="tab-skins">🕊️ BIRDS (22)</button>
 <button class="tab-btn" id="tab-upgrades">⬆️ UPGRADES</button>
 <button class="tab-btn" id="tab-powers">⚡ ITEMS</button>
 </div>
 <div id="tier-filters" class="tier-filters">
-<button class="tier-pill active" data-tier="all">All (16)</button>
+<button class="tier-pill active" data-tier="all">All (22)</button>
 <button class="tier-pill" data-tier="common">Common</button>
 <button class="tier-pill" data-tier="rare">Rare</button>
 <button class="tier-pill" data-tier="epic">Epic ✨</button>
@@ -553,7 +579,7 @@ skill2: { icon: "⛈️", name: "Tempest Eye", cd: 9.4, desc: "Swirling storm ri
 id: "angel", name: "Celestial Seraph", tier: "legendary", price: 580,
 bodyType: "phoenix", wingStyle: "plume", beakType: "songbird", pattern: "gilded", sizeScale: 1.08,
 desc: "Radiant golden-white seraph • Sculpted angel plumage & heavenly harp",
-awakenText: "✨ Score 30+: 6-Wing Prism Seraph + Arch-Doves!",
+awakenText: "✨ Score 30+: Celestial Ribbon Halo + Radiant Seraph Form!",
 body: "#ffffff", breast: "#fef9c3", wingTop: "#fef08a", wingTip: "#f59e0b",
 beak: "#f59e0b", eye: "#0284c7", crest: "halo", tail: "phoenix",
 trailType: "holy", featherColors: ["#ffffff", "#fef08a", "#fde047"], flapSfx: "angel", companion: "chibiCherubs",
@@ -564,7 +590,7 @@ skill2: { icon: "🌟", name: "Choir Beams", cd: 8.8, desc: "5 cathedral light s
 id: "galaxy", name: "Astral Nebula-Bird", tier: "legendary", price: 720,
 bodyType: "peacock", wingStyle: "prism", beakType: "songbird", pattern: "galaxy", sizeScale: 1.08,
 desc: "Living cosmos bird • Embedded stars, nebula crest & iridescent fan tail",
-awakenText: "✨ Score 30+: Prismatic Star-Empress + Twin Galaxies!",
+awakenText: "✨ Score 30+: Starlight Empress + Iridescent Silk Ribbons!",
 body: "#1e1b4b", breast: "#4f46e5", wingTop: "#9333ea", wingTip: "#38bdf8",
 beak: "#38bdf8", eye: "#fde047", crest: "starCrown", tail: "peacock",
 trailType: "cosmic", featherColors: ["#e879f9", "#38bdf8", "#fde047"], flapSfx: "galaxy", companion: "chibiCosmos",
@@ -575,7 +601,7 @@ skill2: { icon: "🪐", name: "Meteor Shower", cd: 8.6, desc: "Starfall rain str
 id: "inferno", name: "Inferno Sovereign", tier: "legendary", price: 880,
 bodyType: "dragon", wingStyle: "dragon", beakType: "dragon", pattern: "gilded", sizeScale: 1.1,
 desc: "Volcanic wyvern-phoenix • Curved demon horns, lava veins & twin imps",
-awakenText: "✨ Score 30+: White-Gold Solar Sovereign + Flame Drakes!",
+awakenText: "✨ Score 30+: White-Gold Solar Aura + Sacred Flame Ribbons!",
 body: "#450a0a", breast: "#dc2626", wingTop: "#ea580c", wingTip: "#facc15",
 beak: "#facc15", eye: "#fef08a", crest: "demonHorns", tail: "dragon",
 trailType: "hellfire", featherColors: ["#facc15", "#f97316", "#dc2626"], flapSfx: "inferno", companion: "chibiImps",
@@ -583,10 +609,10 @@ skill1: { icon: "☄️", name: "Solar Comet", cd: 5.0, desc: "Anime speed-lines
 skill2: { icon: "🌋", name: "Magma Geysers", cd: 8.4, desc: "Volcanic lava eruptions + obsidian shield!", type: "magmaGeysers", dur: 8.0, bonus: 5 }
 },
 {
-id: "aetheris", name: "Aetheris, Dawn Peacock", tier: "mythical", price: 1200,
+id: "aetheris", name: "Aetheris, Dawn Peacock", tier: "mythical", price: 1500,
 bodyType: "peacock", wingStyle: "prism", beakType: "songbird", pattern: "iridescent", sizeScale: 1.12,
 desc: "MYTHICAL • Shimmering dawn peacock with fanned eye-spot plumes & aurora aura",
-awakenText: "✦ Score 30+: Transcendent Rainbow Empress + Twin Aurora Peafowls!",
+awakenText: "✦ Score 30+: Aurora Empress + Prismatic Halo & Silk Ribbons!",
 body: "#0f766e", breast: "#fef08a", wingTop: "#06b6d4", wingTip: "#f43f5e",
 beak: "#fde047", eye: "#f472b6", crest: "peacockCrown", tail: "peacock",
 trailType: "aurora", featherColors: ["#2dd4bf", "#f472b6", "#fde047", "#38bdf8"], flapSfx: "mythicAurora", companion: "mythicPeafowl",
@@ -594,10 +620,10 @@ skill1: { icon: "🦚", name: "Prism Fan", cd: 4.8, desc: "7 iridescent peacock 
 skill2: { icon: "🌈", name: "Aurora Veil", cd: 8.2, desc: "Northern-lights sky curtain: Phase + Magnet + 2x!", type: "auroraVeil", dur: 5.2 }
 },
 {
-id: "tsukuyomi", name: "Tsukuyomi, Lunar Crane", tier: "mythical", price: 1650,
+id: "tsukuyomi", name: "Tsukuyomi, Lunar Crane", tier: "mythical", price: 2200,
 bodyType: "crane", wingStyle: "plume", beakType: "spear", pattern: "galaxy", sizeScale: 1.12,
 desc: "MYTHICAL • Moonlit silver crane crowned by a floating crescent & twin kitsune",
-awakenText: "✦ Score 30+: Sovereign Eclipse Goddess + 9-Tail Silver Kitsune!",
+awakenText: "✦ Score 30+: Moonlit Eclipse Goddess + Twin Silver Ribbons!",
 body: "#1e1b4b", breast: "#e0e7ff", wingTop: "#6366f1", wingTip: "#f8fafc",
 beak: "#e2e8f0", eye: "#38bdf8", crest: "moonCrown", tail: "phoenix",
 trailType: "lunar", featherColors: ["#ffffff", "#c7d2fe", "#38bdf8", "#818cf8"], flapSfx: "mythicLunar", companion: "mythicKitsune",
@@ -605,15 +631,77 @@ skill1: { icon: "🌙", name: "Lunar Eclipse", cd: 4.8, desc: "Colossal moon cre
 skill2: { icon: "🦊", name: "Silver Orbit", cd: 8.0, desc: "4 orbiting moon-blades block orbs & slice Boss/foes!", type: "silverOrbit", dur: 6.0, bonus: 6 }
 },
 {
-id: "solarius", name: "Solarius, World Garuda", tier: "mythical", price: 2200,
+id: "solarius", name: "Solarius, World Garuda", tier: "mythical", price: 3000,
 bodyType: "raptor", wingStyle: "layered", beakType: "hooked", pattern: "gilded", sizeScale: 1.15,
 desc: "MYTHICAL • Colossal golden-emerald sovereign eagle of the World Tree",
-awakenText: "✦ Score 30+: Radiant World-Tree Sovereign + Twin Sun-Guardians!",
+awakenText: "✦ Score 30+: World-Tree Sovereign + Golden Starlight Halo!",
 body: "#065f46", breast: "#fef08a", wingTop: "#eab308", wingTip: "#ffffff",
 beak: "#f59e0b", eye: "#fef08a", crest: "sunCrown", tail: "phoenix",
 trailType: "solar", featherColors: ["#fef08a", "#34d399", "#f59e0b", "#ffffff"], flapSfx: "mythicSolar", companion: "mythicSunSpirits",
 skill1: { icon: "☀️", name: "Sunburst Lance", cd: 4.6, desc: "6 radiant homing sun-spears devastate Boss & sky!", type: "sunburstLance", bonus: 7 },
 skill2: { icon: "🌳", name: "World-Tree Bloom", cd: 8.0, desc: "Golden Shield + 12 Sky Coins + +55% Fever surge!", type: "worldTreeBloom", dur: 8.0 }
+},
+{
+id: "hummingbird", name: "Ruby Hummingbird", tier: "rare", price: 150,
+bodyType: "hummingbird", wingStyle: "flutter", beakType: "needle", pattern: "iridescent", sizeScale: 0.90,
+desc: "Jewel-bright hovering hummingbird • Needle bill & ultra-fast blur wings",
+body: "#059669", breast: "#ecfdf5", wingTop: "#10b981", wingTip: "#f43f5e",
+beak: "#1e293b", eye: "#10b981", crest: "rubyThroat", tail: "forked",
+trailType: "petal", featherColors: ["#34d399", "#f43f5e", "#fef08a"], flapSfx: "hummer", companion: null,
+skill1: { icon: "💐", name: "Nectar Zip", cd: 6.8, desc: "Hyper-agile blink dash + +18% Fever boost!", type: "nectarZip", dur: 1.4, clearR: 98, bonus: 3 },
+skill2: { icon: "🌼", name: "Pollen Cloud", cd: 9.6, desc: "Golden nectar mist slows sky & pulls coins", type: "pollenCloud", dur: 5.2 }
+},
+{
+id: "toucan", name: "Prism Toucan", tier: "rare", price: 180,
+bodyType: "toucan", wingStyle: "broad", beakType: "toucan", pattern: "clean", sizeScale: 1.03,
+desc: "Vibrant jungle toucan • Giant rainbow-gradient bill & tropical fruit spells",
+body: "#1e293b", breast: "#facc15", wingTop: "#0f172a", wingTip: "#22c55e",
+beak: "#fb923c", eye: "#38bdf8", crest: "swallow", tail: "fan",
+trailType: "gold", featherColors: ["#facc15", "#fb923c", "#4ade80"], flapSfx: "water", companion: null,
+skill1: { icon: "🥭", name: "Fruit Volley", cd: 7.4, desc: "4 bouncing tropical orbs blast foes & Boss!", type: "fruitVolley", bonus: 3 },
+skill2: { icon: "🌴", name: "Canopy Gust", cd: 9.8, desc: "Lush jungle leaf vortex + gentle float", type: "canopyBreeze", dur: 4.4 }
+},
+{
+id: "kingfisher", name: "Sapphire Kingfisher", tier: "epic", price: 340,
+bodyType: "kingfisher", wingStyle: "swept", beakType: "spear", pattern: "gradient", sizeScale: 1.0,
+desc: "Electric cobalt dart-bird • Copper breast, dagger bill & piercing aqua lance",
+body: "#0284c7", breast: "#ea580c", wingTop: "#1d4ed8", wingTip: "#38bdf8",
+beak: "#0f172a", eye: "#38bdf8", crest: "kingCrest", tail: "sharp",
+trailType: "water", featherColors: ["#38bdf8", "#fb923c", "#e0f2fe"], flapSfx: "water", companion: "chibiKoi",
+skill1: { icon: "🔱", name: "Aqua Dive-Lance", cd: 6.2, desc: "Piercing sapphire water spear streaks across sky!", type: "aquaLance", dur: 1.4, bonus: 4 },
+skill2: { icon: "💧", name: "Ripple Aegis", cd: 9.2, desc: "Water-ring shield + spawns 6 shimmering coins!", type: "rippleShield", dur: 6.5 }
+},
+{
+id: "swan", name: "Crystal Swan", tier: "epic", price: 390,
+bodyType: "swan", wingStyle: "swan", beakType: "swan", pattern: "gilded", sizeScale: 1.08,
+desc: "Aristocratic snow-white swan • Arched neck, crystal crown & decoy twin",
+body: "#f8fafc", breast: "#e0f2fe", wingTop: "#bae6fd", wingTip: "#ffffff",
+beak: "#f59e0b", eye: "#0284c7", crest: "swanTiara", tail: "fan",
+trailType: "ice", featherColors: ["#ffffff", "#e0f2fe", "#7dd3fc"], flapSfx: "ice", companion: "chibiCherubs",
+skill1: { icon: "💎", name: "Mirror Swan", cd: 7.0, desc: "Summons crystal swan twin firing ice bolts (5.5s)!", type: "mirrorSwan", dur: 5.5, bonus: 4 },
+skill2: { icon: "❄️", name: "Swan Lake", cd: 9.5, desc: "Serene crystal ripples freeze & turn foes to coins!", type: "swanLake", dur: 4.5, bonus: 5 }
+},
+{
+id: "albatross", name: "Tempest Albatross", tier: "legendary", price: 680,
+bodyType: "albatross", wingStyle: "glider", beakType: "hooked", pattern: "barred", sizeScale: 1.1,
+desc: "Sovereign oceanic glider • Sweeping sea-foam wingspan & twin maelstroms",
+awakenText: "✨ Score 30+: Oceanic Sovereign + Twin Storm Silk Ribbons!",
+body: "#e2e8f0", breast: "#ffffff", wingTop: "#334155", wingTip: "#38bdf8",
+beak: "#fbbf24", eye: "#0ea5e9", crest: "plume", tail: "forked",
+trailType: "wind", featherColors: ["#ffffff", "#7dd3fc", "#94a3b8"], flapSfx: "thunder", companion: "chibiCloud",
+skill1: { icon: "🌪️", name: "Maelstrom", cd: 5.6, desc: "Twin swirling sea-wind tornadoes sweep entire sky!", type: "maelstromVortex", dur: 2.2, bonus: 5 },
+skill2: { icon: "⚓", name: "Sky Anchor", cd: 8.8, desc: "Time slow + golden updraft + 10 treasure coins!", type: "skyAnchor", dur: 5.5 }
+},
+{
+id: "valkyrie", name: "Seraphina, Star Valkyrie", tier: "mythical", price: 2600,
+bodyType: "valkyrie", wingStyle: "prism", beakType: "swan", pattern: "iridescent", sizeScale: 1.12,
+desc: "MYTHICAL • Armored celestial swan-valkyrie wielding starlight judgement swords",
+awakenText: "✦ Score 30+: Astral Valkyrie Empress + Radiant Blade Halo!",
+body: "#fdf4ff", breast: "#f5d0fe", wingTop: "#c084fc", wingTip: "#fef08a",
+beak: "#fbbf24", eye: "#e879f9", crest: "valkyrieHelm", tail: "phoenix",
+trailType: "aurora", featherColors: ["#ffffff", "#f0abfc", "#fef08a", "#38bdf8"], flapSfx: "mythicValkyrie", companion: "mythicValkyrie",
+skill1: { icon: "⚔️", name: "Valkyrie Swords", cd: 4.6, desc: "6 heavenly star-swords rain down & impale Boss!", type: "valkyrieSwords", bonus: 7 },
+skill2: { icon: "🌌", name: "Astral Dome", cd: 8.2, desc: "Invincible star dome + 2x coins + +45% Fever!", type: "astralSanctuary", dur: 5.6 }
 }
 ];
 const ORB_TYPES = [
@@ -636,6 +724,17 @@ return hyb;
 }
 return SKINS[0];
 }
+const TIER_STATS = {
+common: { speedMult: 1.00, gravMult: 1.00, flapMult: 1.00, dmgMult: 1.00, cdMult: 1.12, coinBonus: 0.00, magnetR: 0, feverMult: 1.00, shieldStart: false, shieldRegen: 0, badge: "SPD 1.0× • BASE", passive: "Balanced Flight" },
+rare: { speedMult: 1.06, gravMult: 0.96, flapMult: 1.01, dmgMult: 1.20, cdMult: 1.00, coinBonus: 0.12, magnetR: 62, feverMult: 1.08, shieldStart: false, shieldRegen: 0, badge: "SPD 1.06× • +20% DMG", passive: "Breeze Drift (coin pull + agile glide)" },
+epic: { speedMult: 1.12, gravMult: 0.93, flapMult: 1.03, dmgMult: 1.45, cdMult: 0.90, coinBonus: 0.24, magnetR: 94, feverMult: 1.18, shieldStart: false, shieldRegen: 0, badge: "SPD 1.12× • +45% DMG", passive: "Sky Mastery (Companion + faster CD)" },
+legendary: { speedMult: 1.18, gravMult: 0.90, flapMult: 1.05, dmgMult: 1.80, cdMult: 0.80, coinBonus: 0.38, magnetR: 128, feverMult: 1.32, shieldStart: true, shieldRegen: 0, badge: "SPD 1.18× • +80% DMG", passive: "Free Start Shield + Dual Companions" },
+mythical: { speedMult: 1.24, gravMult: 0.87, flapMult: 1.07, dmgMult: 2.25, cdMult: 0.72, coinBonus: 0.60, magnetR: 168, feverMult: 1.48, shieldStart: true, shieldRegen: 26, badge: "SPD 1.24× • +125% DMG", passive: "Auto-Regen Shield (26s) + Mythic Power" }
+};
+function getTierStats(skinOrTier) {
+const t = typeof skinOrTier === "string" ? skinOrTier : (skinOrTier && skinOrTier.tier ? skinOrTier.tier : "common");
+return TIER_STATS[t] || TIER_STATS.common;
+}
 function getBirdLevel(id) {
 const xp = save.birdXp[id] || 0;
 if (xp >= 260) return 5;
@@ -645,9 +744,11 @@ if (xp >= 25) return 2;
 return 1;
 }
 function getCdMultiplier(id) {
+const sk = getSkin(id);
+const ts = getTierStats(sk);
 const masteryCut = (getBirdLevel(id) - 1) * 0.05;
 const shrineCut = (save.upgrades.cd || 0) * 0.05;
-return Math.max(0.55, 1 - masteryCut - shrineCut);
+return Math.max(0.48, ts.cdMult * (1 - masteryCut - shrineCut));
 }
 function addBirdXp(id, amount) {
 const prevLv = getBirdLevel(id);
@@ -734,40 +835,88 @@ return "#" + ((1 << 24) + (r << 16) + (g << 8) + bl).toString(16).slice(1);
 }
 const TIER_RANK = { common: 0, rare: 1, epic: 2, legendary: 3, mythical: 4 };
 const RANK_TIER = ["common", "rare", "epic", "legendary", "mythical"];
-const BODY_MUTATIONS = ["swallow", "crane", "raptor", "owl", "phoenix", "dragon", "peacock"];
-const WING_MUTATIONS = ["layered", "swept", "broad", "plume", "dragon", "prism"];
+const BODY_MUTATIONS = ["swallow", "crane", "raptor", "owl", "phoenix", "dragon", "peacock", "hummingbird", "toucan", "swan", "kingfisher", "albatross", "valkyrie"];
+const WING_MUTATIONS = ["layered", "swept", "broad", "plume", "dragon", "prism", "flutter", "swan", "glider"];
 const PATTERN_MUTATIONS = ["clean", "barred", "spotted", "gradient", "iridescent", "galaxy", "gilded"];
-const CREST_MUTATIONS = ["swallow", "plume", "owlEars", "flame", "horns", "halo", "bolt", "starCrown", "peacockCrown", "moonCrown", "sunCrown"];
+const CREST_MUTATIONS = ["swallow", "plume", "owlEars", "flame", "horns", "halo", "bolt", "starCrown", "peacockCrown", "moonCrown", "sunCrown", "rubyThroat", "kingCrest", "swanTiara", "valkyrieHelm"];
 const TAIL_MUTATIONS = ["forked", "long", "blade", "sharp", "fan", "phoenix", "dragon", "peacock"];
 const HYBRID_PREFIXES = ["Dawn", "Frost", "Aether", "Ember", "Lunar", "Storm", "Jade", "Star", "Prism", "Mist", "Solar", "Gale"];
-function createHybridBird(pA, pB, prismBoost) {
-const shinyChance = Math.min(0.75, 0.20 + (save.upgrades.shiny || 0) * 0.07 + (prismBoost ? 0.25 : 0));
+const HYBRID_PALETTES = [
+["#0ea5e9","#e0f2fe","#1e3a8a","#38bdf8"], ["#f43f5e","#ffe4e6","#9f1239","#fda4af"],
+["#10b981","#d1fae5","#065f46","#6ee7b7"], ["#8b5cf6","#ede9fe","#4c1d95","#c4b5fd"],
+["#f59e0b","#fef3c7","#92400e","#fde047"], ["#ec4899","#fce7f3","#831843","#f9a8d4"],
+["#06b6d4","#cffafe","#155e75","#67e8f9"], ["#ef4444","#fee2e2","#7f1d1d","#fca5a5"]
+];
+function getBreedOdds(pA, pB, mode) {
+const charm = save.upgrades.shiny || 0;
+let w;
+if (mode === "mystery") {
+w = [0, 58 - charm * 1.4, 36 + charm * 0.25, 5.2 + charm * 0.8, 0.8 + charm * 0.35];
+} else {
+const rA = TIER_RANK[pA ? pA.tier : "common"] || 0;
+const rB = pB ? (TIER_RANK[pB.tier] || 0) : 1;
+const hiCnt = (rA >= 3 ? 1 : 0) + (rB >= 3 ? 1 : 0);
+if (mode === "prism") {
+if (hiCnt === 2) w = [0, 0, 32 - charm * 1.5, 52 + charm * 0.5, 16 + charm * 1.0];
+else if (hiCnt === 1) w = [0, 24 - charm * 1.2, 53, 19 + charm * 0.7, 4.0 + charm * 0.5];
+else w = [0, 48 - charm * 1.4, 43.5, 7.0 + charm * 0.9, 1.5 + charm * 0.5];
+} else {
+if (hiCnt === 2) w = [0, 6, 44 - charm * 1.2, 41 + charm * 0.6, 9.0 + charm * 0.6];
+else if (hiCnt === 1) w = [4, 36 - charm * 1.0, 46, 12 + charm * 0.6, 2.0 + charm * 0.4];
+else w = [38 - charm * 1.2, 42, 16.5 + charm * 0.4, 3.0 + charm * 0.55, 0.5 + charm * 0.25];
+}
+}
+const sum = w.reduce((a, b) => a + Math.max(0, b), 0) || 100;
+return w.map(v => Math.max(0, v) / sum * 100);
+}
+function rollTierFromOdds(odds) {
+let r = Math.random() * 100, acc = 0;
+for (let i = 0; i < odds.length; i++) {
+acc += odds[i];
+if (r <= acc) return RANK_TIER[i];
+}
+return "rare";
+}
+function pickSkinOfTier(targetTier) {
+const list = SKINS.filter(s => s.tier === targetTier);
+if (list.length > 0) return list[Math.floor(Math.random() * list.length)];
+return SKINS[0];
+}
+function createHybridBird(pA, pB, mode) {
+const charm = save.upgrades.shiny || 0;
+const prism = mode === "prism";
+const shinyChance = Math.min(0.60, 0.12 + charm * 0.05 + (prism ? 0.16 : 0));
 const shiny = Math.random() < shinyChance;
-const mutChance = 0.28 + (prismBoost ? 0.22 : 0);
-let tierRank = Math.max(TIER_RANK[pA.tier] || 0, TIER_RANK[pB.tier] || 0);
-if (shiny && Math.random() < 0.45) tierRank = Math.min(4, tierRank + 1);
-if (prismBoost && tierRank < 2) tierRank = 2;
-const tier = RANK_TIER[tierRank];
+const odds = getBreedOdds(pA, pB, mode);
+const tier = rollTierFromOdds(odds);
+const tierRank = TIER_RANK[tier] || 0;
 const pick = (arr) => arr[Math.floor(Math.random() * arr.length)];
-const bodyType = Math.random() < mutChance ? pick(BODY_MUTATIONS) : (Math.random() < 0.5 ? (pA.bodyType || "swallow") : (pB.bodyType || "raptor"));
-const wingStyle = Math.random() < mutChance ? pick(WING_MUTATIONS) : (Math.random() < 0.5 ? (pB.wingStyle || "layered") : (pA.wingStyle || "plume"));
-const beakType = bodyType === "crane" ? "spear" : (bodyType === "owl" ? "owl" : (bodyType === "dragon" ? "dragon" : (bodyType === "raptor" ? "hooked" : (Math.random() < 0.5 ? (pA.beakType || "songbird") : (pB.beakType || "hooked")))));
-const pattern = Math.random() < (mutChance + 0.15) ? pick(PATTERN_MUTATIONS) : (Math.random() < 0.5 ? (pA.pattern || "barred") : (pB.pattern || "spotted"));
-const crest = Math.random() < mutChance ? pick(CREST_MUTATIONS) : (Math.random() < 0.5 ? pA.crest : pB.crest);
-const tail = Math.random() < mutChance ? pick(TAIL_MUTATIONS) : (Math.random() < 0.5 ? pB.tail : pA.tail);
-const sizeScale = +(0.94 + Math.random() * 0.2).toFixed(2);
-const paletteMix = Math.random();
-let bodyCol = paletteMix < 0.4 ? blendHex(pA.body, pB.body, 0.3 + Math.random() * 0.4) : (paletteMix < 0.7 ? pA.body : pB.wingTop);
-if (shiny) bodyCol = blendHex(bodyCol, pick(["#fef08a", "#f472b6", "#67e8f9", "#ffffff"]), 0.38);
-const wingTopCol = paletteMix < 0.5 ? pB.wingTop : blendHex(pA.wingTop, pB.wingTip, 0.5);
-const wingTipCol = shiny ? "#ffffff" : (Math.random() < 0.5 ? pA.wingTip : pB.wingTip);
-const breastCol = blendHex(pA.breast, pB.breast, Math.random());
-const nA = Math.random() < 0.3 ? pick(HYBRID_PREFIXES) : pA.name.replace("✨ ", "").replace(",", "").split(" ")[0];
-const partsB = pB.name.replace("✨ ", "").replace(",", "").split(" ");
+const tierDonor = pickSkinOfTier(tier);
+const mutChance = 0.52 + (prism ? 0.18 : 0);
+const altBodies = BODY_MUTATIONS.filter(b => b !== pA.bodyType);
+const bodyType = Math.random() < mutChance ? pick(altBodies) : (Math.random() < 0.5 ? (pB.bodyType || pick(altBodies)) : (tierDonor.bodyType || pick(BODY_MUTATIONS)));
+const wingStyle = Math.random() < mutChance ? pick(WING_MUTATIONS) : (Math.random() < 0.5 ? (pB.wingStyle || "layered") : (tierDonor.wingStyle || "plume"));
+const beakType = bodyType === "toucan" ? "toucan" : (bodyType === "hummingbird" ? "needle" : (bodyType === "swan" || bodyType === "valkyrie" ? "swan" : (bodyType === "crane" || bodyType === "kingfisher" ? "spear" : (bodyType === "owl" ? "owl" : (bodyType === "dragon" ? "dragon" : (bodyType === "raptor" || bodyType === "albatross" ? "hooked" : (Math.random() < 0.5 ? (pA.beakType || "songbird") : (pB.beakType || "hooked"))))))));
+const pattern = pick(PATTERN_MUTATIONS);
+const crest = Math.random() < 0.55 ? pick(CREST_MUTATIONS) : (Math.random() < 0.5 ? pA.crest : pB.crest);
+const tail = Math.random() < 0.55 ? pick(TAIL_MUTATIONS) : (Math.random() < 0.5 ? pB.tail : pA.tail);
+const sizeScale = +(0.93 + Math.random() * 0.14).toFixed(2);
+const pal = pick(HYBRID_PALETTES);
+const colorMode = Math.random();
+let bodyCol = colorMode < 0.45 ? blendHex(pA.body, pB.wingTop, 0.5) : (colorMode < 0.78 ? pal[0] : pB.body);
+let wingTopCol = colorMode < 0.45 ? blendHex(pB.wingTop, pal[2], 0.45) : pal[2];
+let wingTipCol = shiny ? "#ffffff" : (colorMode < 0.5 ? pal[3] : pA.wingTip);
+let breastCol = colorMode < 0.5 ? pal[1] : blendHex(pA.breast, pB.breast, 0.5);
+if (shiny) bodyCol = blendHex(bodyCol, pick(["#fef08a", "#f472b6", "#67e8f9"]), 0.35);
+const nA = Math.random() < 0.45 ? pick(HYBRID_PREFIXES) : pA.name.replace("✨ ", "").replace(",", "").split(" ")[0];
+const partsB = (tierRank >= 3 ? tierDonor : pB).name.replace("✨ ", "").replace(",", "").split(" ");
 const nB = partsB[partsB.length - 1];
 const name = (shiny ? "✨ " : "") + nA + " " + nB;
-const compPool = [pA.companion, pB.companion, "chibiPhoenix", "chibiDragon", "chibiKoi", "mythicPeafowl", "mythicKitsune"].filter(Boolean);
-const comp = (tierRank >= 2) ? (pA.companion || pB.companion || pick(compPool)) : (pA.companion || pB.companion || null);
+const maxParentRank = Math.max(TIER_RANK[pA.tier] || 0, TIER_RANK[pB.tier] || 0);
+const sk1Src = ((TIER_RANK[pA.tier] || 0) <= tierRank) ? pA : tierDonor;
+const sk2Src = ((TIER_RANK[pB.tier] || 0) <= tierRank) ? pB : tierDonor;
+const compPool = ["chibiPhoenix", "chibiDragon", "chibiKoi", "chibiSpellbook", "chibiCloud", "chibiCherubs", "mythicPeafowl", "mythicKitsune", "mythicSunSpirits"];
+const comp = tierRank >= 2 ? (tierDonor.companion || pA.companion || pB.companion || pick(compPool)) : null;
 return {
 id: "hyb_" + Date.now() + "_" + Math.floor(Math.random() * 999),
 isHybrid: true, shiny: shiny, name: name, tier: tier, price: 0,
@@ -777,40 +926,37 @@ body: bodyCol, breast: breastCol, wingTop: wingTopCol, wingTip: wingTipCol,
 beak: Math.random() < 0.5 ? pA.beak : pB.beak,
 eye: shiny ? "#fde047" : (Math.random() < 0.5 ? pA.eye : pB.eye),
 crest, tail,
-trailType: Math.random() < 0.5 ? pA.trailType : pB.trailType,
-featherColors: [pA.featherColors[0], pB.featherColors[0], shiny ? "#fef08a" : wingTipCol],
-flapSfx: Math.random() < 0.5 ? pA.flapSfx : pB.flapSfx,
+trailType: tierRank >= 4 ? "aurora" : (Math.random() < 0.5 ? sk1Src.trailType : sk2Src.trailType),
+featherColors: [bodyCol, wingTopCol, shiny ? "#fef08a" : wingTipCol],
+flapSfx: Math.random() < 0.5 ? sk1Src.flapSfx : sk2Src.flapSfx,
 companion: comp,
-skill1: Object.assign({}, pA.skill1),
-skill2: Object.assign({}, pB.skill2)
+skill1: Object.assign({}, sk1Src.skill1),
+skill2: Object.assign({}, sk2Src.skill2)
 };
 }
 function startBreedingEgg(pAId, pBId, mode) {
 if (save.activeEgg) { showToast("Hatch your current egg first!"); return; }
 const incCut = save.upgrades.incubator || 0;
-let pA, pB, goal = Math.max(4, 10 - incCut), prism = false, isMystery = false;
+let pA, pB, goal = Math.max(4, 10 - incCut);
+const wildPick = () => pickSkinOfTier(rollTierFromOdds([35, 40, 20, 4.2, 0.8]));
 if (mode === "mystery") {
 if (save.mysteryEggs <= 0) { showToast("No Mystery Eggs left!"); return; }
 save.mysteryEggs--;
-const pool = SKINS.slice(1);
-pA = pool[Math.floor(Math.random() * pool.length)];
-pB = pool[Math.floor(Math.random() * pool.length)];
+pA = wildPick(); pB = wildPick();
 goal = Math.max(4, 8 - incCut);
-isMystery = true;
 } else if (mode === "prism") {
 if (save.coins < 150) { showToast("Need 150 🪙 for Prism Breed!"); return; }
 pA = getSkin(pAId);
-pB = (pBId === "wild_spirit") ? SKINS[5 + Math.floor(Math.random() * (SKINS.length - 5))] : getSkin(pBId);
+pB = (pBId === "wild_spirit") ? wildPick() : getSkin(pBId);
 save.coins -= 150;
 goal = Math.max(4, 8 - incCut);
-prism = true;
 } else {
 if (save.coins < 30) { showToast("Need 30 🪙 to breed!"); return; }
 pA = getSkin(pAId);
-pB = (pBId === "wild_spirit") ? SKINS[1 + Math.floor(Math.random() * (SKINS.length - 1))] : getSkin(pBId);
+pB = (pBId === "wild_spirit") ? wildPick() : getSkin(pBId);
 save.coins -= 30;
 }
-save.activeEgg = { pA: pA.id, pB: pB.id, pAName: pA.name, pBName: pB.name, isMystery, prism, prog: 0, goal };
+save.activeEgg = { pA: pA.id, pB: pB.id, pAName: pA.name, pBName: pB.name, mode: mode, isMystery: mode === "mystery", prism: mode === "prism", prog: 0, goal };
 persist(); SFX.buy();
 showToast("🥚 Egg warming! Pass " + goal + " islands or Instant-Hatch!");
 renderNest();
@@ -818,12 +964,14 @@ renderNest();
 function hatchActiveEgg() {
 if (!save.activeEgg || save.activeEgg.prog < save.activeEgg.goal) return;
 const egg = save.activeEgg;
-const hyb = createHybridBird(getSkin(egg.pA), getSkin(egg.pB), !!egg.prism);
+const mode = egg.mode || (egg.isMystery ? "mystery" : (egg.prism ? "prism" : "normal"));
+const hyb = createHybridBird(getSkin(egg.pA), getSkin(egg.pB), mode);
 save.hybrids.unshift(hyb);
 save.equippedSkin = hyb.id;
 save.activeEgg = null;
 persist(); SFX.awaken();
-showToast(hyb.shiny ? ("✨ SHINY HATCHED: " + hyb.name + "!") : ("🐣 Hatched " + hyb.name + "!"));
+const tag = hyb.tier === "mythical" ? "✦ MYTHICAL " : (hyb.tier === "legendary" ? "👑 LEGENDARY " : (hyb.shiny ? "✨ SHINY " : "🐣 "));
+showToast(tag + "HATCHED: " + hyb.name + "!");
 renderNest();
 }
 let audioCtx = null, sfxGain = null, bgmGain = null;
@@ -973,6 +1121,8 @@ case "galaxy": noiseSweep("pink",0.22,420,1900,"bandpass",2.0,0.18,0); tone(329.
 case "inferno": noiseSweep("brown",0.26,170,600,"lowpass",1.0,0.50,0); tone(146.83,110.0,0.22,"triangle",0.20,0,750); tone(440,587.33,0.14,"sine",0.10,0.04); break;
 case "mythicAurora": noiseSweep("pink",0.24,700,2600,"bandpass",1.4,0.18,0); [587.33,739.99,880,1174.66].forEach((f,i)=>tone(f,f*1.02,0.28,"sine",0.14-i*0.012,i*0.03)); break;
 case "mythicLunar": noiseSweep("pink",0.22,500,1900,"bandpass",1.6,0.18,0); [440,659.25,987.77,1318.5].forEach((f,i)=>tone(f,f,0.32,"sine",0.14-i*0.015,i*0.032)); break;
+case "hummer": noiseSweep("pink",0.10,1400,3200,"bandpass",2.2,0.18,0); tone(1046.5,1318.5,0.09,"sine",0.13,0); tone(1567.98,1760,0.08,"sine",0.09,0.03); break;
+case "mythicValkyrie": noiseSweep("pink",0.22,800,3000,"bandpass",1.5,0.18,0); [659.25,880,1046.5,1318.5].forEach((f,i)=>tone(f,f*1.01,0.3,"sine",0.14-i*0.015,i*0.028)); break;
 case "mythicSolar": noiseSweep("brown",0.22,190,640,"lowpass",1.0,0.40,0); [392,587.33,783.99,1174.66].forEach((f,i)=>tone(f,f*1.01,0.28,"triangle",0.14-i*0.015,i*0.025,2000)); break;
 default: noiseSweep("pink",0.17,300,1050,"bandpass",1.1,0.34,0); noiseSweep("brown",0.13,200,420,"lowpass",1.0,0.24,0); tone(523.25,659.25,0.12,"sine",0.09,0.01); break;
 }
@@ -1032,7 +1182,7 @@ const activeBuffs = { phase: 0, hyperMagnet: 0, slowmo: 0, surge: 0, glide: 0, d
 let activeSkillVisual = null;
 let dashClearRadius = 0, dashKillBonus = 3, skillCD = [0, 0];
 let score = 0, runCoins = 0, skyCycle = 0.0;
-let feverVal = 0, feverTimer = 0, flapCountForBoss = 0;
+let feverVal = 0, feverTimer = 0, flapCountForBoss = 0, mythicShieldTimer = 0;
 let boss = null, bossOrbs = [], bossBeams = [], nextBossScore = 25, bossKillCount = 0;
 let islands = [], creatures = [], projectiles = [], shockwaves = [], skillEffects = [];
 let coins = [], orbs = [], feathers = [], particles = [], popups = [];
@@ -1100,107 +1250,132 @@ elTopCoins.textContent = (state === STATES.PLAYING || state === STATES.READY) ? 
 elBtnSfx.textContent = save.sfx ? "🔊" : "🔇"; elBtnSfx.classList.toggle("muted", !save.sfx);
 elBtnBgm.textContent = save.bgm ? "🎵" : "🎶"; elBtnBgm.classList.toggle("muted", !save.bgm);
 }
-function drawAnimeWing(c, skin, phaseStroke, isBack, smear, isAwakened, animTime, extraAngle) {
+function drawAnimeWing(c, skin, phaseStroke, isBack, smear, isAwakened, animTime, extraAngle, tipLag) {
 c.save();
 const ws = skin.wingStyle || "layered";
-const shoulderAng = (isBack ? (-0.34 + phaseStroke * 0.72) : (-0.16 + phaseStroke * 0.94)) + (extraAngle || 0);
-const liftY = isBack ? (-4 + phaseStroke * 5.2) : (-1 + phaseStroke * 8.2);
-const tipFlex = -phaseStroke * 5.0;
+const lag = typeof tipLag === "number" ? tipLag : phaseStroke * 0.8;
+const shoulderAng = (isBack ? (-0.34 + phaseStroke * 0.76) : (-0.15 + phaseStroke * 0.96)) + (extraAngle || 0);
+const liftY = isBack ? (-4 + phaseStroke * 5.2) : (-1 + phaseStroke * 8.4);
+const tipFlex = -lag * 6.4;
+const foldX = isBack ? 1 : (1 - Math.max(0, -phaseStroke) * 0.14);
 c.translate(isBack ? 2 : -2, liftY);
 c.rotate(shoulderAng);
-if (isBack) c.scale(0.84, 0.84);
-if (isAwakened) c.scale(skin.tier === "mythical" ? 1.54 : 1.4, skin.tier === "mythical" ? 1.32 : 1.24);
+c.scale(isBack ? 0.84 : foldX, isBack ? 0.84 : 1.0);
+if (isAwakened) c.scale(1.07, 1.03);
 if (!isBack && smear > 0.06) {
-c.save(); c.globalAlpha = smear * 0.42;
+c.save(); c.globalAlpha = smear * 0.45;
 c.strokeStyle = isAwakened ? "#fef9c3" : skin.wingTip;
-c.lineWidth = 4.2; c.lineCap = "round";
-c.beginPath(); c.arc(-6, -2, 23, -2.4, -0.7); c.stroke(); c.restore();
+c.lineWidth = 4.0; c.lineCap = "round";
+c.beginPath(); c.arc(-7, -2, 23, -2.45, -0.65); c.stroke();
+c.lineWidth = 1.8; c.strokeStyle = "#ffffff";
+c.beginPath(); c.arc(-7, -2, 27, -2.2, -0.8); c.stroke();
+c.restore();
 }
-const grad = c.createLinearGradient(-32, -18, 8, 12);
+const grad = c.createLinearGradient(-35, -18, 8, 12);
 if (isAwakened) {
-const hue = (animTime * 95) % 360;
+const hue = (animTime * 80) % 360;
 if (skin.tier === "mythical") {
-grad.addColorStop(0, "#ffffff");
-grad.addColorStop(0.35, "hsl(" + hue + ",100%,78%)");
-grad.addColorStop(0.7, "hsl(" + ((hue + 80) % 360) + ",95%,68%)");
-grad.addColorStop(1, skin.body);
+grad.addColorStop(0, "#ffffff"); grad.addColorStop(0.32, "hsl(" + hue + ",95%,78%)"); grad.addColorStop(0.7, skin.wingTop); grad.addColorStop(1, skin.body);
 } else if (skin.id === "angel") {
-grad.addColorStop(0, "#ffffff"); grad.addColorStop(0.5, "#fef08a"); grad.addColorStop(1, "#f59e0b");
+grad.addColorStop(0, "#ffffff"); grad.addColorStop(0.45, "#fef9c3"); grad.addColorStop(1, "#f59e0b");
 } else if (skin.id === "galaxy") {
-grad.addColorStop(0, "hsl(" + hue + ",95%,78%)"); grad.addColorStop(0.55, "hsl(" + ((hue + 75) % 360) + ",90%,65%)"); grad.addColorStop(1, "#312e81");
+grad.addColorStop(0, "#e0f2fe"); grad.addColorStop(0.45, "hsl(" + hue + ",90%,72%)"); grad.addColorStop(1, "#1e1b4b");
 } else {
-grad.addColorStop(0, "#ffffff"); grad.addColorStop(0.4, "#fef08a"); grad.addColorStop(0.75, "#f97316"); grad.addColorStop(1, "#991b1b");
+grad.addColorStop(0, "#ffffff"); grad.addColorStop(0.38, "#fef08a"); grad.addColorStop(0.72, "#f97316"); grad.addColorStop(1, "#991b1b");
 }
 } else if (skin.pattern === "iridescent") {
-const ih = (animTime * 70) % 360;
-grad.addColorStop(0, skin.wingTip);
-grad.addColorStop(0.45, "hsl(" + ih + ",85%,62%)");
-grad.addColorStop(1, skin.body);
+const ih = (animTime * 68) % 360;
+grad.addColorStop(0, skin.wingTip); grad.addColorStop(0.48, "hsl(" + ih + ",82%,60%)"); grad.addColorStop(1, skin.body);
 } else {
-grad.addColorStop(0, skin.wingTip);
-grad.addColorStop(0.5, skin.wingTop);
-grad.addColorStop(1, skin.body);
+grad.addColorStop(0, skin.wingTip); grad.addColorStop(0.5, skin.wingTop); grad.addColorStop(1, skin.body);
 }
 c.fillStyle = isBack && !isAwakened ? skin.wingTop : grad;
-c.strokeStyle = isAwakened ? "rgba(255,255,255,0.88)" : "rgba(15, 23, 42, 0.72)";
-c.lineWidth = 1.45; c.lineJoin = "round";
-if (ws === "dragon") {
+c.strokeStyle = isAwakened ? "rgba(255,255,255,0.92)" : "rgba(15, 23, 42, 0.74)";
+c.lineWidth = isAwakened ? 1.55 : 1.35; c.lineJoin = "round";
+if (ws === "flutter") {
+const blurA = Math.sin(animTime * 48) * 0.45;
+c.rotate(blurA);
+c.save(); c.globalAlpha = 0.36; c.fillStyle = skin.wingTip;
+c.beginPath(); c.ellipse(-15, -7, 17, 7, -0.35, 0, Math.PI * 2); c.fill(); c.restore();
+c.beginPath(); c.moveTo(4, 0); c.quadraticCurveTo(-5, -16, -26, -12 + tipFlex * 0.4); c.quadraticCurveTo(-22, 0, -9, 5); c.closePath(); c.fill(); c.stroke();
+} else if (ws === "swan") {
 c.beginPath();
-c.moveTo(6, 1); c.lineTo(-8, -17 + tipFlex * 0.5); c.lineTo(-32, -14 + tipFlex);
-c.quadraticCurveTo(-22, -6 + tipFlex * 0.5, -26, 1 + tipFlex * 0.4);
-c.quadraticCurveTo(-16, 2, -16, 8);
-c.quadraticCurveTo(-6, 7, 6, 1); c.closePath(); c.fill(); c.stroke();
-c.strokeStyle = isAwakened ? "#fef08a" : "rgba(15,23,42,0.5)"; c.lineWidth = 1.2;
+c.moveTo(7, 2); c.bezierCurveTo(1, -18, -14, -22 + tipFlex * 0.7, -33, -10 + tipFlex);
+c.lineTo(-24, -4 + tipFlex * 0.7); c.lineTo(-31, 1 + tipFlex * 0.55);
+c.lineTo(-21, 5 + tipFlex * 0.35); c.quadraticCurveTo(-11, 11, 7, 2); c.closePath(); c.fill(); c.stroke();
+} else if (ws === "glider") {
 c.beginPath();
-c.moveTo(-8, -17 + tipFlex * 0.5); c.lineTo(-26, 1 + tipFlex * 0.4);
-c.moveTo(-8, -17 + tipFlex * 0.5); c.lineTo(-16, 8); c.stroke();
+c.moveTo(6, 1); c.bezierCurveTo(-4, -14, -22, -16 + tipFlex * 0.7, -39, -9 + tipFlex);
+c.lineTo(-30, -3 + tipFlex * 0.65); c.lineTo(-35, 1 + tipFlex * 0.5);
+c.lineTo(-21, 4 + tipFlex * 0.3); c.lineTo(-10, 7); c.closePath(); c.fill(); c.stroke();
+} else if (skin.crest === "visor" && ws === "swept") {
+c.beginPath();
+c.moveTo(6, 0); c.lineTo(-4, -13); c.lineTo(-34, -12 + tipFlex); c.lineTo(-27, -5 + tipFlex * 0.7);
+c.lineTo(-32, -1 + tipFlex * 0.5); c.lineTo(-20, 3 + tipFlex * 0.3); c.lineTo(-10, 6); c.closePath(); c.fill(); c.stroke();
+if (!isBack) { c.strokeStyle = "#67e8f9"; c.lineWidth = 1.6; c.beginPath(); c.moveTo(-4, -8); c.lineTo(-29, -9 + tipFlex * 0.8); c.moveTo(-6, -2); c.lineTo(-24, -2 + tipFlex * 0.5); c.stroke(); }
+} else if (ws === "dragon") {
+c.beginPath();
+c.moveTo(6, 2); c.lineTo(-9, -18 + tipFlex * 0.5); c.lineTo(-34, -15 + tipFlex);
+c.quadraticCurveTo(-24, -6 + tipFlex * 0.5, -28, 2 + tipFlex * 0.4);
+c.quadraticCurveTo(-18, 2, -18, 9); c.quadraticCurveTo(-8, 7, 6, 2); c.closePath(); c.fill(); c.stroke();
+c.fillStyle = "#fef08a"; c.beginPath(); c.moveTo(-10, -17 + tipFlex * 0.5); c.lineTo(-6, -23 + tipFlex * 0.5); c.lineTo(-6, -15 + tipFlex * 0.5); c.closePath(); c.fill();
+c.strokeStyle = isAwakened ? "#fef08a" : "rgba(15,23,42,0.58)"; c.lineWidth = 1.3;
+c.beginPath(); c.moveTo(-9, -18 + tipFlex * 0.5); c.lineTo(-28, 2 + tipFlex * 0.4); c.moveTo(-9, -18 + tipFlex * 0.5); c.lineTo(-18, 9); c.stroke();
 } else if (ws === "swept") {
 c.beginPath();
-c.moveTo(6, 0); c.quadraticCurveTo(-4, -15, -34, -10 + tipFlex);
-c.lineTo(-24, -4 + tipFlex * 0.6); c.lineTo(-31, -1 + tipFlex * 0.5);
-c.lineTo(-21, 3 + tipFlex * 0.3); c.lineTo(-12, 7); c.quadraticCurveTo(-1, 7, 6, 0);
-c.closePath(); c.fill(); c.stroke();
+c.moveTo(6, 0); c.quadraticCurveTo(-3, -15, -35, -11 + tipFlex);
+c.lineTo(-24, -5 + tipFlex * 0.7); c.lineTo(-33, -1 + tipFlex * 0.55);
+c.lineTo(-22, 3 + tipFlex * 0.35); c.lineTo(-27, 7 + tipFlex * 0.25); c.lineTo(-12, 7); c.quadraticCurveTo(-1, 7, 6, 0); c.closePath(); c.fill(); c.stroke();
 } else if (ws === "broad") {
 c.beginPath();
-c.moveTo(7, 1); c.bezierCurveTo(-1, -17, -18, -19 + tipFlex * 0.6, -28, -9 + tipFlex * 0.8);
-c.quadraticCurveTo(-30, 1 + tipFlex * 0.4, -22, 6 + tipFlex * 0.2);
-c.quadraticCurveTo(-16, 10, -10, 8); c.quadraticCurveTo(-2, 10, 7, 1);
-c.closePath(); c.fill(); c.stroke();
+c.moveTo(7, 1); c.bezierCurveTo(0, -18, -19, -20 + tipFlex * 0.5, -29, -8 + tipFlex * 0.7);
+c.quadraticCurveTo(-31, 2 + tipFlex * 0.3, -23, 7 + tipFlex * 0.2);
+c.quadraticCurveTo(-17, 11, -11, 8.5); c.quadraticCurveTo(-2, 10.5, 7, 1); c.closePath(); c.fill(); c.stroke();
 } else if (ws === "prism") {
 c.beginPath();
-c.moveTo(6, 1); c.bezierCurveTo(-3, -17, -18, -20 + tipFlex, -32, -12 + tipFlex);
-c.lineTo(-23, -5 + tipFlex * 0.7); c.lineTo(-30, 0 + tipFlex * 0.5);
-c.lineTo(-20, 4 + tipFlex * 0.3); c.lineTo(-11, 8); c.quadraticCurveTo(0, 8, 6, 1);
-c.closePath(); c.fill(); c.stroke();
+c.moveTo(6, 1); c.bezierCurveTo(-3, -17, -18, -20 + tipFlex, -33, -11 + tipFlex);
+c.lineTo(-23, -4 + tipFlex * 0.7); c.lineTo(-31, 1 + tipFlex * 0.5);
+c.lineTo(-20, 5 + tipFlex * 0.3); c.lineTo(-11, 8.5); c.quadraticCurveTo(0, 8, 6, 1); c.closePath(); c.fill(); c.stroke();
 if (!isBack) {
-c.fillStyle = "#fef08a"; c.beginPath(); c.ellipse(-18, -7 + tipFlex * 0.5, 3.2, 2.0, -0.2, 0, Math.PI * 2); c.fill();
-c.fillStyle = skin.eye; c.beginPath(); c.arc(-18, -7 + tipFlex * 0.5, 1.3, 0, Math.PI * 2); c.fill();
+c.fillStyle = "#fef08a"; c.beginPath(); c.ellipse(-18, -7 + tipFlex * 0.5, 3.3, 2.1, -0.2, 0, Math.PI * 2); c.fill();
+c.fillStyle = skin.eye; c.beginPath(); c.arc(-18, -7 + tipFlex * 0.5, 1.35, 0, Math.PI * 2); c.fill();
 }
 } else {
 c.beginPath();
-c.moveTo(6, 1); c.bezierCurveTo(-2, -15, -15, -18 + tipFlex, -31, -12 + tipFlex);
+c.moveTo(6, 1); c.bezierCurveTo(-2, -15, -16, -18 + tipFlex, -32, -12 + tipFlex);
 c.lineTo(-22, -6 + tipFlex * 0.75); c.lineTo(-29, -2 + tipFlex * 0.6);
-c.lineTo(-20, 2 + tipFlex * 0.45); c.lineTo(-25, 6 + tipFlex * 0.3);
-c.lineTo(-13, 8); c.quadraticCurveTo(-1, 8, 6, 1); c.closePath(); c.fill(); c.stroke();
+c.lineTo(-20, 2 + tipFlex * 0.45); c.lineTo(-25, 6 + tipFlex * 0.3); c.lineTo(-13, 8); c.quadraticCurveTo(-1, 8, 6, 1); c.closePath(); c.fill(); c.stroke();
 }
-if (!isBack) {
-c.fillStyle = "rgba(255,255,255,0.22)";
-c.beginPath(); c.ellipse(-4, -3 + tipFlex * 0.2, 11, 5.2, -0.2, 0, Math.PI * 2); c.fill();
-c.strokeStyle = "rgba(255,255,255,0.58)"; c.lineWidth = 1.1;
+if (!isBack && ws !== "flutter") {
+c.fillStyle = "rgba(255,255,255,0.24)";
+c.beginPath(); c.ellipse(-4, -3 + tipFlex * 0.18, 11.5, 5.2, -0.2, 0, Math.PI * 2); c.fill();
+c.fillStyle = "rgba(15,23,42,0.14)";
+c.beginPath(); c.ellipse(-10, 3 + tipFlex * 0.25, 10, 3.2, -0.1, 0, Math.PI * 2); c.fill();
+c.strokeStyle = isAwakened ? "rgba(255,255,255,0.9)" : "rgba(255,255,255,0.58)"; c.lineWidth = 1.1;
 c.beginPath();
 c.moveTo(3, -1); c.quadraticCurveTo(-9, -12 + tipFlex * 0.5, -26, -11 + tipFlex);
 c.moveTo(0, 1); c.lineTo(-20, -3 + tipFlex * 0.5);
 c.moveTo(-2, 3); c.lineTo(-17, 2 + tipFlex * 0.3);
 c.stroke();
 if (skin.pattern === "barred") {
-c.strokeStyle = "rgba(15,23,42,0.42)"; c.lineWidth = 1.4;
+c.strokeStyle = "rgba(15,23,42,0.44)"; c.lineWidth = 1.4;
 c.beginPath(); c.moveTo(-12, -10 + tipFlex * 0.4); c.lineTo(-9, 5); c.moveTo(-19, -10 + tipFlex * 0.5); c.lineTo(-16, 4); c.stroke();
 } else if (skin.pattern === "spotted") {
-c.fillStyle = "rgba(15,23,42,0.38)";
+c.fillStyle = "rgba(15,23,42,0.4)";
 c.beginPath(); c.arc(-11, -5, 1.5, 0, Math.PI * 2); c.arc(-18, -3 + tipFlex * 0.4, 1.4, 0, Math.PI * 2); c.arc(-15, 2, 1.3, 0, Math.PI * 2); c.fill();
-} else if (skin.pattern === "gilded") {
-c.strokeStyle = "rgba(254,240,138,0.85)"; c.lineWidth = 1.1;
-c.beginPath(); c.moveTo(-5, -6); c.lineTo(-22, -7 + tipFlex * 0.6); c.stroke();
+} else if (skin.pattern === "gilded" || isAwakened) {
+c.strokeStyle = "rgba(254,240,138,0.88)"; c.lineWidth = 1.25;
+c.beginPath(); c.moveTo(-4, -6); c.lineTo(-24, -8 + tipFlex * 0.6); c.stroke();
+}
+if (isAwakened) {
+c.save(); c.globalAlpha = 0.54;
+c.strokeStyle = skin.tier === "mythical" ? ("hsl(" + ((animTime * 110) % 360) + ",100%,84%)") : "#fef9c3";
+c.lineWidth = 2.0; c.lineCap = "round";
+c.beginPath();
+c.moveTo(-28, -12 + tipFlex); c.lineTo(-35, -14 + tipFlex);
+c.moveTo(-27, -2 + tipFlex * 0.6); c.lineTo(-33, -2 + tipFlex * 0.6);
+c.moveTo(-23, 5 + tipFlex * 0.3); c.lineTo(-28, 6 + tipFlex * 0.3);
+c.stroke(); c.restore();
 }
 }
 c.restore();
@@ -1208,237 +1383,250 @@ c.restore();
 function renderAnimeBird(c, skin, hasShield, wingAngle, flapBoost, smear, isBlinking, animTime, curVy, isAwakened) {
 c.save();
 const sc = skin.sizeScale || 1.0;
-c.scale(sc, sc);
-const stroke = Math.sin(wingAngle) * 0.72 + flapBoost * 0.62;
+const breathe = 1 + Math.sin(animTime * 4.2) * 0.018;
+const sx = sc * (1 - flapBoost * 0.05);
+const sy = sc * breathe * (1 + flapBoost * 0.075);
+c.scale(sx, sy);
+const stroke = Math.sin(wingAngle) * 0.72 + flapBoost * 0.65;
+const tipLag = Math.sin(wingAngle - 0.68) * 0.78 + flapBoost * 0.5;
 const bt = skin.bodyType || "swallow";
 const isMyth = skin.tier === "mythical";
+const tw = Math.sin(animTime * 9.5) * 3.0;
+const vyBend = Math.max(-6, Math.min(6, (curVy || 0) * 0.014));
 if (isAwakened) {
-const hue = (animTime * 115) % 360;
-const rad = c.createRadialGradient(0, 0, 6, 0, 0, isMyth ? 46 : 38);
-if (isMyth) {
-rad.addColorStop(0, "rgba(255,255,255,0.68)");
-rad.addColorStop(0.42, "hsla(" + hue + ",100%,76%,0.44)");
-rad.addColorStop(0.75, "hsla(" + ((hue + 110) % 360) + ",95%,64%,0.22)");
-rad.addColorStop(1, "rgba(0,0,0,0)");
-} else if (skin.id === "angel") {
-rad.addColorStop(0, "rgba(255,255,255,0.58)"); rad.addColorStop(0.5, "rgba(254,240,138,0.34)"); rad.addColorStop(1, "rgba(56,189,248,0)");
-} else if (skin.id === "galaxy") {
-rad.addColorStop(0, "hsla(" + hue + ",100%,80%,0.48)"); rad.addColorStop(0.55, "hsla(" + ((hue + 100) % 360) + ",90%,60%,0.26)"); rad.addColorStop(1, "rgba(0,0,0,0)");
-} else {
-rad.addColorStop(0, "rgba(255,255,255,0.55)"); rad.addColorStop(0.45, "rgba(251,146,60,0.38)"); rad.addColorStop(1, "rgba(220,38,38,0)");
+const hue = (animTime * 95) % 360;
+const auraCol = isMyth ? ("hsla(" + hue + ",100%,76%,0.34)") : (skin.id === "galaxy" ? "rgba(192,132,252,0.34)" : "rgba(254,240,138,0.34)");
+const rad = c.createRadialGradient(0, 0, 5, 0, 0, 31);
+rad.addColorStop(0, "rgba(255,255,255,0.46)"); rad.addColorStop(0.55, auraCol); rad.addColorStop(1, "rgba(0,0,0,0)");
+c.fillStyle = rad; c.beginPath(); c.arc(0, 0, 31, 0, Math.PI * 2); c.fill();
+c.save(); c.rotate(animTime * 1.9);
+c.strokeStyle = isMyth ? ("hsla(" + hue + ",100%,86%,0.85)") : "rgba(254,249,195,0.82)"; c.lineWidth = 1.3;
+c.beginPath(); c.arc(0, -1, 21.5, 0, Math.PI * 2); c.stroke();
+for (let k = 0; k < 4; k++) {
+const a = k * (Math.PI / 2), pX = Math.cos(a) * 21.5, pY = -1 + Math.sin(a) * 21.5;
+c.fillStyle = "#ffffff"; c.beginPath(); c.moveTo(pX, pY - 3); c.lineTo(pX + 1.5, pY); c.lineTo(pX, pY + 3); c.lineTo(pX - 1.5, pY); c.closePath(); c.fill();
 }
-c.fillStyle = rad; c.beginPath(); c.arc(0, 0, (isMyth ? 46 : 38) + Math.sin(animTime * 8) * 3, 0, Math.PI * 2); c.fill();
-c.save(); c.rotate(animTime * 2.2);
-c.strokeStyle = isMyth ? ("hsla(" + hue + ",100%,84%,0.85)") : "rgba(254,249,195,0.75)";
-c.lineWidth = isMyth ? 2.0 : 1.6; c.setLineDash([7, 5]);
-c.beginPath(); c.arc(0, 0, isMyth ? 31 : 26, 0, Math.PI * 2); c.stroke();
-c.setLineDash([]); c.restore();
-if (isMyth) {
-c.save(); c.rotate(-animTime * 1.8);
-c.strokeStyle = "#ffffff"; c.lineWidth = 1.4; c.setLineDash([4, 6]);
-c.beginPath(); c.arc(0, 0, 23, 0, Math.PI * 2); c.stroke(); c.setLineDash([]); c.restore();
-}
-c.save(); c.scale(isMyth ? 1.32 : 1.24, isMyth ? 1.3 : 1.24);
-drawAnimeWing(c, skin, stroke * 0.65, true, 0.2, true, animTime, -0.68);
-drawAnimeWing(c, skin, stroke * 0.72, true, 0.2, true, animTime, -0.22);
-drawAnimeWing(c, skin, stroke * 0.68, true, 0.2, true, animTime, 0.42);
-if (isMyth) drawAnimeWing(c, skin, stroke * 0.62, true, 0.25, true, animTime, 0.78);
 c.restore();
-c.save();
-const orbitCnt = isMyth ? 8 : 6;
-for (let fp = 0; fp < orbitCnt; fp++) {
-const fa = animTime * 2.9 + fp * (Math.PI * 2 / orbitCnt);
-const fx = Math.cos(fa) * (isMyth ? 39 : 35), fy = Math.sin(fa) * (isMyth ? 28 : 24);
-c.fillStyle = (isMyth || skin.id === "galaxy") ? ("hsl(" + ((hue + fp * 45) % 360) + ",100%,80%)") : (skin.id === "angel" ? "#fef9c3" : "#fb923c");
-c.beginPath(); c.ellipse(fx, fy, 4.8, 1.9, fa + Math.PI / 2, 0, Math.PI * 2); c.fill();
+c.save(); c.lineCap = "round";
+for (let rb = -1; rb <= 1; rb += 2) {
+const w1 = Math.sin(animTime * 7 + rb) * 7, w2 = Math.cos(animTime * 6 - rb) * 9;
+c.strokeStyle = isMyth ? ("hsla(" + ((hue + (rb > 0 ? 70 : 0)) % 360) + ",100%,82%,0.75)") : "rgba(254,249,195,0.72)";
+c.lineWidth = 2.0;
+c.beginPath(); c.moveTo(-4, rb * 6); c.bezierCurveTo(-18, rb * 15 + w1, -34, rb * 4 + w2, -50, rb * 11 - w1 * 0.6); c.stroke();
 }
 c.restore();
 } else if (isMyth || skin.tier === "legendary") {
-const aCol = isMyth ? "rgba(244,114,182,0.32)" : (skin.id === "angel" ? "rgba(254,240,138,0.28)" : (skin.id === "galaxy" ? "rgba(192,132,252,0.3)" : "rgba(249,115,22,0.3)"));
-c.fillStyle = aCol; c.beginPath(); c.ellipse(0, 0, isMyth ? 31 : 27, 21, 0, 0, Math.PI * 2); c.fill();
+c.fillStyle = isMyth ? "rgba(244,114,182,0.22)" : "rgba(254,240,138,0.18)";
+c.beginPath(); c.ellipse(0, 0, 24, 17, 0, 0, Math.PI * 2); c.fill();
 }
-drawAnimeWing(c, skin, stroke * 0.85 - 0.16, true, 0, isAwakened, animTime, 0);
-c.save();
-c.strokeStyle = skin.beak; c.lineWidth = bt === "crane" ? 1.5 : 1.7; c.lineCap = "round";
+drawAnimeWing(c, skin, stroke * 0.85 - 0.16, true, 0, isAwakened, animTime, 0, tipLag * 0.8);
+c.save(); c.strokeStyle = skin.beak; c.lineCap = "round";
 if (bt === "crane") {
-c.beginPath(); c.moveTo(-8, 7); c.lineTo(-29, 11); c.moveTo(-6, 8); c.lineTo(-27, 14); c.stroke();
-} else if (bt === "raptor" || bt === "owl") {
-c.beginPath(); c.moveTo(-2, 9); c.lineTo(-6, 13); c.lineTo(-3, 14); c.moveTo(2, 9); c.lineTo(-2, 13); c.stroke();
+c.lineWidth = 1.6;
+c.beginPath(); c.moveTo(-9, 6); c.lineTo(-34, 11); c.lineTo(-38, 10); c.moveTo(-34, 11); c.lineTo(-37, 13.5);
+c.moveTo(-7, 7.5); c.lineTo(-31, 15); c.lineTo(-35, 14); c.moveTo(-31, 15); c.lineTo(-34, 17); c.stroke();
+} else if (bt === "raptor" || bt === "owl" || bt === "albatross") {
+c.fillStyle = skin.breast; c.beginPath(); c.ellipse(-1, 9.5, 4.2, 3.0, 0, 0, Math.PI * 2); c.fill();
+c.lineWidth = 1.8; c.beginPath(); c.moveTo(-1, 11); c.lineTo(-6, 15); c.lineTo(-2, 16); c.moveTo(2, 10.5); c.lineTo(-2, 14.5); c.stroke();
+} else if (bt === "dragon") {
+c.lineWidth = 2.0; c.strokeStyle = skin.body; c.beginPath(); c.moveTo(-6, 8); c.lineTo(-10, 14); c.lineTo(-6, 15); c.stroke();
 }
 c.restore();
-const tw = Math.sin(animTime * 9.5) * 3.0;
-const vyBend = Math.max(-6, Math.min(6, (curVy || 0) * 0.014));
-c.save();
-c.strokeStyle = isAwakened ? "rgba(255,255,255,0.75)" : "rgba(22, 32, 58, 0.68)";
-c.lineWidth = 1.3;
+const tailSplay = 1 + flapBoost * 0.22;
+c.save(); c.scale(1, tailSplay);
+c.strokeStyle = isAwakened ? "rgba(255,255,255,0.82)" : "rgba(18, 28, 52, 0.72)"; c.lineWidth = 1.3;
 if (skin.tail === "peacock") {
-const tLen = isAwakened ? 1.35 : 1.05;
-for (let p = -2; p <= 2; p++) {
-const py = p * 6.5 + tw * 0.5 - vyBend * 0.7;
-const px = -38 * tLen + Math.abs(p) * 5;
-c.strokeStyle = isAwakened ? "#fef08a" : skin.wingTop; c.lineWidth = 2.0;
-c.beginPath(); c.moveTo(-12, 3); c.quadraticCurveTo(-24, py * 0.6, px, py); c.stroke();
-c.fillStyle = isAwakened ? "#ffffff" : skin.wingTip;
-c.beginPath(); c.ellipse(px, py, 4.8, 3.2, p * 0.14, 0, Math.PI * 2); c.fill();
-c.fillStyle = "#fef08a"; c.beginPath(); c.ellipse(px, py, 2.8, 1.9, p * 0.14, 0, Math.PI * 2); c.fill();
-c.fillStyle = skin.eye; c.beginPath(); c.arc(px, py, 1.3, 0, Math.PI * 2); c.fill();
+for (let p = -3; p <= 3; p++) {
+const py = p * 5.2 + tw * 0.45 - vyBend * 0.65, px = -39 + Math.abs(p) * 3.8;
+c.strokeStyle = isAwakened ? "#fef08a" : skin.wingTop; c.lineWidth = 1.8;
+c.beginPath(); c.moveTo(-12, 3); c.quadraticCurveTo(-24, py * 0.55, px, py); c.stroke();
+c.fillStyle = isAwakened ? "#ffffff" : skin.wingTip; c.beginPath(); c.ellipse(px, py, 4.4, 2.8, p * 0.14, 0, Math.PI * 2); c.fill();
+c.fillStyle = "#fef08a"; c.beginPath(); c.ellipse(px, py, 2.5, 1.6, p * 0.14, 0, Math.PI * 2); c.fill();
+c.fillStyle = skin.eye; c.beginPath(); c.arc(px, py, 1.15, 0, Math.PI * 2); c.fill();
 }
 } else if (skin.tail === "phoenix") {
-const tLen = isAwakened ? 1.36 : 1.04;
 c.fillStyle = isAwakened ? "#ffffff" : skin.wingTip;
-c.beginPath(); c.moveTo(-13, 2); c.quadraticCurveTo(-28 * tLen, -8 + tw - vyBend, -46 * tLen, -3 + tw - vyBend); c.quadraticCurveTo(-26 * tLen, 5, -13, 5); c.closePath(); c.fill();
-c.fillStyle = isAwakened ? (skin.id === "galaxy" ? "#38bdf8" : "#fde047") : skin.wingTop;
-c.beginPath(); c.moveTo(-13, 4); c.quadraticCurveTo(-27 * tLen, 9 - tw - vyBend, -42 * tLen, 14 - tw - vyBend); c.quadraticCurveTo(-24 * tLen, 11, -12, 7); c.closePath(); c.fill();
-if (isAwakened || isMyth) {
-c.fillStyle = isMyth ? "#f472b6" : "#fb923c";
-c.beginPath(); c.moveTo(-13, 3); c.quadraticCurveTo(-34, 2 + tw * 0.6, -56, 4 - vyBend); c.quadraticCurveTo(-30, 8, -13, 5); c.closePath(); c.fill();
-}
+c.beginPath(); c.moveTo(-13, 2); c.quadraticCurveTo(-29, -8 + tw - vyBend, -46, -3 + tw - vyBend); c.quadraticCurveTo(-27, 5, -13, 5); c.closePath(); c.fill();
+c.fillStyle = isAwakened ? "#fde047" : skin.wingTop;
+c.beginPath(); c.moveTo(-13, 4); c.quadraticCurveTo(-27, 9 - tw - vyBend, -42, 14 - tw - vyBend); c.quadraticCurveTo(-24, 11, -12, 7); c.closePath(); c.fill();
+c.fillStyle = isAwakened ? "#f472b6" : skin.body;
+c.beginPath(); c.moveTo(-13, 3); c.quadraticCurveTo(-33, 2 + tw * 0.6, -50, 4 - vyBend); c.quadraticCurveTo(-30, 7, -13, 5); c.closePath(); c.fill();
 } else if (skin.tail === "forked") {
 c.fillStyle = skin.wingTop;
-c.beginPath(); c.moveTo(-12, 1); c.lineTo(-35, -7 + tw * 0.6 - vyBend * 0.6); c.lineTo(-21, 3); c.lineTo(-33, 12 + tw * 0.6 - vyBend * 0.6); c.lineTo(-12, 6); c.closePath(); c.fill(); c.stroke();
+c.beginPath(); c.moveTo(-12, 1); c.lineTo(-38, -8 + tw * 0.6 - vyBend * 0.6); c.lineTo(-20, 3); c.lineTo(-36, 13 + tw * 0.6 - vyBend * 0.6); c.lineTo(-12, 6); c.closePath(); c.fill(); c.stroke();
 } else if (skin.tail === "dragon") {
-c.strokeStyle = skin.body; c.lineWidth = 4.4; c.lineCap = "round";
-c.beginPath(); c.moveTo(-12, 3); c.quadraticCurveTo(-25, 9 + tw - vyBend, -38, 0 + tw - vyBend); c.stroke();
-c.fillStyle = skin.wingTip; c.strokeStyle = "rgba(22,32,58,0.7)"; c.lineWidth = 1.3;
-c.beginPath(); c.moveTo(-36, 0 + tw - vyBend); c.lineTo(-45, -5 + tw - vyBend); c.lineTo(-39, 6 + tw - vyBend); c.closePath(); c.fill(); c.stroke();
+c.strokeStyle = skin.body; c.lineWidth = 4.5; c.lineCap = "round";
+c.beginPath(); c.moveTo(-12, 3); c.quadraticCurveTo(-26, 10 + tw - vyBend, -41, -1 + tw - vyBend); c.stroke();
+c.fillStyle = skin.wingTip;
+c.beginPath(); c.moveTo(-22, 4 + tw * 0.4); c.lineTo(-24, -1 + tw * 0.4); c.lineTo(-19, 4 + tw * 0.4); c.moveTo(-31, 4 + tw * 0.7); c.lineTo(-34, -2 + tw * 0.7); c.lineTo(-28, 3 + tw * 0.7); c.fill();
+c.fillStyle = skin.wingTip; c.strokeStyle = "rgba(22,32,58,0.75)"; c.lineWidth = 1.3;
+c.beginPath(); c.moveTo(-39, -1 + tw - vyBend); c.lineTo(-48, -6 + tw - vyBend); c.lineTo(-43, 6 + tw - vyBend); c.closePath(); c.fill(); c.stroke();
 } else if (skin.tail === "fan") {
-c.fillStyle = skin.wingTop;
-c.beginPath(); c.moveTo(-11, 2); c.lineTo(-27, -6 + tw * 0.4); c.quadraticCurveTo(-31, 3, -27, 11 + tw * 0.4); c.lineTo(-11, 7); c.closePath(); c.fill(); c.stroke();
+c.fillStyle = skin.wingTop; c.beginPath(); c.moveTo(-11, 2); c.lineTo(-24, -5 + tw * 0.3); c.quadraticCurveTo(-28, 3, -24, 11 + tw * 0.3); c.lineTo(-11, 7); c.closePath(); c.fill(); c.stroke();
 } else if (skin.tail === "long") {
-c.fillStyle = skin.wingTop;
-c.beginPath(); c.moveTo(-13, 2); c.quadraticCurveTo(-27, -2 + tw - vyBend, -39, 4 + tw - vyBend); c.quadraticCurveTo(-25, 10, -12, 6); c.closePath(); c.fill(); c.stroke();
+c.fillStyle = skin.wingTop; c.beginPath(); c.moveTo(-13, 2); c.quadraticCurveTo(-27, -2 + tw - vyBend, -38, 4 + tw - vyBend); c.quadraticCurveTo(-25, 10, -12, 6); c.closePath(); c.fill(); c.stroke();
+} else if (skin.tail === "blade") {
+c.fillStyle = skin.wingTip; c.beginPath(); c.moveTo(-12, 1); c.lineTo(-34, -4 + tw * 0.4); c.lineTo(-28, 3); c.lineTo(-33, 9 + tw * 0.4); c.lineTo(-12, 6); c.closePath(); c.fill(); c.stroke();
 } else {
-c.fillStyle = skin.wingTop;
-c.beginPath(); c.moveTo(-12, 1); c.lineTo(-30, -4 + tw * 0.5 - vyBend * 0.5); c.lineTo(-25, 3); c.lineTo(-29, 10 + tw * 0.5 - vyBend * 0.5); c.lineTo(-12, 6); c.closePath(); c.fill(); c.stroke();
+c.fillStyle = skin.wingTop; c.beginPath(); c.moveTo(-12, 1); c.lineTo(-30, -4 + tw * 0.5 - vyBend * 0.5); c.lineTo(-25, 3); c.lineTo(-29, 10 + tw * 0.5 - vyBend * 0.5); c.lineTo(-12, 6); c.closePath(); c.fill(); c.stroke();
 }
 c.restore();
 let headX = 12.5, headY = -4.5;
 const bGrad = c.createLinearGradient(0, -14, 0, 12);
 if (isAwakened) {
-if (isMyth) { const hh = (animTime * 90) % 360; bGrad.addColorStop(0, "#ffffff"); bGrad.addColorStop(0.45, "hsl(" + hh + ",95%,75%)"); bGrad.addColorStop(1, skin.body); }
+const hh = (animTime * 85) % 360;
+if (isMyth) { bGrad.addColorStop(0, "#ffffff"); bGrad.addColorStop(0.45, "hsl(" + hh + ",95%,78%)"); bGrad.addColorStop(1, skin.body); }
 else if (skin.id === "angel") { bGrad.addColorStop(0, "#ffffff"); bGrad.addColorStop(1, "#fef08a"); }
-else if (skin.id === "galaxy") { bGrad.addColorStop(0, "#e879f9"); bGrad.addColorStop(0.5, "#6366f1"); bGrad.addColorStop(1, "#38bdf8"); }
-else { bGrad.addColorStop(0, "#fef08a"); bGrad.addColorStop(0.5, "#f97316"); bGrad.addColorStop(1, "#b91c1c"); }
+else if (skin.id === "galaxy") { bGrad.addColorStop(0, "#e0f2fe"); bGrad.addColorStop(0.5, "#a855f7"); bGrad.addColorStop(1, "#312e81"); }
+else { bGrad.addColorStop(0, "#fef9c3"); bGrad.addColorStop(0.5, "#f97316"); bGrad.addColorStop(1, "#991b1b"); }
 } else {
 bGrad.addColorStop(0, skin.body); bGrad.addColorStop(1, skin.breast);
 }
-c.fillStyle = bGrad;
-c.strokeStyle = isAwakened ? "#ffffff" : "rgba(18, 28, 52, 0.78)";
-c.lineWidth = 1.75;
-if (bt === "crane") {
-headX = 20; headY = -8.5;
+c.fillStyle = bGrad; c.strokeStyle = isAwakened ? "#ffffff" : "rgba(18, 28, 52, 0.8)"; c.lineWidth = 1.75;
+if (bt === "hummingbird") {
+headX = 10.5; headY = -7.0;
+c.beginPath(); c.moveTo(-12, 5); c.bezierCurveTo(-7, -7, 3, -11, 11.5, -10.5); c.quadraticCurveTo(16, -9, 15, -3.5); c.quadraticCurveTo(13, 5, 2, 9); c.quadraticCurveTo(-7, 9.5, -12, 5); c.closePath(); c.fill(); c.stroke();
+c.fillStyle = "#f43f5e"; c.beginPath(); c.ellipse(11, -2.5, 4.5, 3.2, -0.4, 0, Math.PI * 2); c.fill();
+} else if (bt === "toucan") {
+headX = 11.5; headY = -6.0;
+c.beginPath(); c.ellipse(-2, 3, 13.5, 9.5, -0.1, 0, Math.PI * 2); c.fill(); c.stroke();
+c.beginPath(); c.arc(10.5, -5.5, 8.2, 0, Math.PI * 2); c.fill(); c.stroke();
+c.fillStyle = "#facc15"; c.beginPath(); c.ellipse(9, 1.5, 7.2, 6.2, -0.2, 0, Math.PI * 2); c.fill();
+} else if (bt === "swan" || bt === "valkyrie") {
+headX = 19.5; headY = -12.0;
 c.beginPath();
-c.moveTo(-16, 4); c.bezierCurveTo(-10, -7, 2, -8, 9, -4);
-c.quadraticCurveTo(15, -10, 19, -12.5); c.quadraticCurveTo(25, -12, 24, -6);
-c.quadraticCurveTo(18, -3, 13, 3); c.quadraticCurveTo(4, 10, -8, 9.5);
-c.quadraticCurveTo(-15, 9, -16, 4); c.closePath(); c.fill(); c.stroke();
+c.moveTo(-17, 4); c.bezierCurveTo(-10, -7, 3, -7.5, 10, -3);
+c.bezierCurveTo(14, -9, 14, -16, 20, -16.5); c.quadraticCurveTo(25.5, -16, 24.5, -10);
+c.quadraticCurveTo(19, -7, 16, 2); c.quadraticCurveTo(8, 11, -8, 10.5); c.quadraticCurveTo(-15, 9.5, -17, 4); c.closePath(); c.fill(); c.stroke();
+if (bt === "valkyrie") {
+c.fillStyle = "#fde047"; c.strokeStyle = "#92400e"; c.lineWidth = 1.2;
+c.beginPath(); c.moveTo(4, -2); c.lineTo(15, 1); c.lineTo(11, 7); c.lineTo(2, 4); c.closePath(); c.fill(); c.stroke();
+}
+} else if (bt === "kingfisher") {
+headX = 12.5; headY = -6.0;
+c.beginPath(); c.ellipse(-2, 3, 12.5, 8.2, -0.1, 0, Math.PI * 2); c.fill(); c.stroke();
+c.beginPath(); c.ellipse(11, -5.5, 8.8, 7.2, -0.1, 0, Math.PI * 2); c.fill(); c.stroke();
+c.fillStyle = skin.breast; c.beginPath(); c.ellipse(2, 5.5, 9.5, 4.8, -0.1, 0, Math.PI * 2); c.fill();
+} else if (bt === "albatross") {
+headX = 17.5; headY = -5.2;
+c.beginPath(); c.moveTo(-18, 3); c.bezierCurveTo(-10, -8, 8, -9.5, 19, -8.5); c.quadraticCurveTo(23.5, -7, 22, -2); c.quadraticCurveTo(16, 7.5, 2, 9.5); c.quadraticCurveTo(-11, 9.5, -18, 3); c.closePath(); c.fill(); c.stroke();
+} else if (bt === "crane") {
+headX = 23; headY = -7.2;
+c.beginPath(); c.moveTo(-16, 4); c.bezierCurveTo(-10, -6.5, 2, -6.5, 9, -2.5); c.quadraticCurveTo(16, -8.5, 22, -11); c.quadraticCurveTo(28, -10.5, 26.5, -4.5); c.quadraticCurveTo(19, -2, 13, 3.5); c.quadraticCurveTo(4, 9.5, -8, 9); c.quadraticCurveTo(-15, 8.5, -16, 4); c.closePath(); c.fill(); c.stroke();
 } else if (bt === "owl") {
-headX = 10.5; headY = -6.5;
-c.beginPath(); c.ellipse(-2, 3, 14, 10.5, -0.1, 0, Math.PI * 2); c.fill(); c.stroke();
-c.beginPath(); c.arc(9.5, -5.8, 9.2, 0, Math.PI * 2); c.fill(); c.stroke();
-c.fillStyle = skin.breast;
-c.beginPath(); c.ellipse(11.8, -5.6, 6.2, 6.8, 0.1, 0, Math.PI * 2); c.fill();
+headX = 9.5; headY = -8.2;
+c.beginPath(); c.ellipse(-2, 4, 14.5, 11.2, -0.15, 0, Math.PI * 2); c.fill(); c.stroke();
+c.beginPath(); c.arc(9.0, -7.8, 10.2, 0, Math.PI * 2); c.fill(); c.stroke();
+c.fillStyle = skin.breast; c.beginPath(); c.ellipse(11.8, -7.6, 6.8, 7.6, 0.08, 0, Math.PI * 2); c.fill();
+c.strokeStyle = "rgba(15,23,42,0.28)"; c.lineWidth = 1.2;
+c.beginPath(); c.arc(2, 5, 3, 0.2, 2.9); c.arc(-4, 7, 3, 0.2, 2.9); c.arc(6, 8, 3, 0.2, 2.9); c.stroke();
 } else if (bt === "raptor") {
-headX = 14.5; headY = -6.2;
-c.beginPath();
-c.moveTo(-16, 4); c.bezierCurveTo(-9, -10, 4, -12, 14, -11);
-c.quadraticCurveTo(20, -9, 19.5, -2.5); c.quadraticCurveTo(18, 7.5, 5, 11.5);
-c.quadraticCurveTo(-8, 12, -16, 4); c.closePath(); c.fill(); c.stroke();
+headX = 15.5; headY = -6.8;
+c.beginPath(); c.moveTo(-16, 4); c.bezierCurveTo(-10, -11, 3, -13, 14.5, -11.5); c.quadraticCurveTo(21.5, -10, 20.5, -3); c.quadraticCurveTo(19, 8.5, 5, 12.2); c.quadraticCurveTo(-8, 12.5, -16, 4); c.closePath(); c.fill(); c.stroke();
+if (skin.id === "solarius") { c.fillStyle = "#fde047"; c.strokeStyle = "#92400e"; c.lineWidth = 1.2; c.beginPath(); c.moveTo(6, -6); c.lineTo(14, -2); c.lineTo(11, 4); c.lineTo(4, 1); c.closePath(); c.fill(); c.stroke(); }
 } else if (bt === "dragon") {
-headX = 18.5; headY = -8.2;
-c.beginPath();
-c.moveTo(-16, 4); c.bezierCurveTo(-9, -9, 4, -8, 11, -5);
-c.quadraticCurveTo(15, -12, 21, -12.5); c.lineTo(24.5, -6);
-c.quadraticCurveTo(17, -2, 13, 5); c.quadraticCurveTo(2, 11, -16, 4); c.closePath(); c.fill(); c.stroke();
-} else if (bt === "peacock" || bt === "phoenix") {
+headX = 19.5; headY = -8.8;
+c.fillStyle = skin.wingTip; c.beginPath(); c.moveTo(-10, -3); c.lineTo(-12, -9); c.lineTo(-6, -5); c.lineTo(-5, -11); c.lineTo(0, -6); c.lineTo(2, -12); c.lineTo(6, -6); c.closePath(); c.fill();
+c.fillStyle = bGrad; c.beginPath(); c.moveTo(-16, 4); c.bezierCurveTo(-9, -8, 4, -8, 11, -5); c.quadraticCurveTo(15, -13, 22, -13); c.lineTo(26, -6.5); c.quadraticCurveTo(18, -2, 13, 5); c.quadraticCurveTo(2, 11.5, -16, 4); c.closePath(); c.fill(); c.stroke();
+c.strokeStyle = "rgba(15,23,42,0.45)"; c.lineWidth = 1.2; c.beginPath(); c.moveTo(-4, 8); c.lineTo(-1, 3); c.moveTo(2, 9); c.lineTo(5, 4); c.moveTo(8, 8); c.lineTo(10, 3); c.stroke();
+} else if (bt === "peacock") {
+headX = 17.5; headY = -9.2;
+c.beginPath(); c.moveTo(-16, 4); c.bezierCurveTo(-10, -7, 2, -8, 9, -4); c.quadraticCurveTo(13, -13.5, 18.5, -13.5); c.quadraticCurveTo(23, -11.5, 21.5, -6); c.quadraticCurveTo(16, 0, 11, 7); c.quadraticCurveTo(0, 11.5, -16, 4); c.closePath(); c.fill(); c.stroke();
+} else if (bt === "phoenix") {
 headX = 16.5; headY = -8.0;
-c.beginPath();
-c.moveTo(-16, 3.5); c.bezierCurveTo(-9, -9, 3, -9, 10, -5);
-c.quadraticCurveTo(14, -12.5, 18.5, -12.2); c.quadraticCurveTo(22.5, -10, 21, -4.5);
-c.quadraticCurveTo(16, 2, 11, 7.5); c.quadraticCurveTo(0, 12, -16, 3.5); c.closePath(); c.fill(); c.stroke();
+c.beginPath(); c.moveTo(-16, 3.5); c.bezierCurveTo(-9, -9, 3, -9, 10, -5); c.quadraticCurveTo(14, -12.5, 18.5, -12.2); c.quadraticCurveTo(22.5, -10, 21, -4.5); c.quadraticCurveTo(16, 2, 11, 7.5); c.quadraticCurveTo(0, 12, -16, 3.5); c.closePath(); c.fill(); c.stroke();
 } else {
 headX = 12.2; headY = -4.2;
-c.beginPath();
-c.moveTo(-15, 3); c.bezierCurveTo(-8, -10, 5, -10.5, 13, -7.8);
-c.quadraticCurveTo(18, -5.8, 17, -1); c.quadraticCurveTo(16, 6.5, 5, 9.8);
-c.quadraticCurveTo(-7, 10.5, -15, 3); c.closePath(); c.fill(); c.stroke();
+c.beginPath(); c.moveTo(-15, 3); c.bezierCurveTo(-8, -9.5, 5, -10, 13, -7.5); c.quadraticCurveTo(17.5, -5.5, 16.5, -1); c.quadraticCurveTo(15.5, 6, 5, 9.2); c.quadraticCurveTo(-7, 10, -15, 3); c.closePath(); c.fill(); c.stroke();
 }
-c.strokeStyle = "rgba(255,255,255,0.58)"; c.lineWidth = 1.3;
-c.beginPath(); c.moveTo(-10, -3); c.quadraticCurveTo(2, -9, headX - 2, headY - 3); c.stroke();
-if (bt !== "owl") {
-c.fillStyle = isAwakened ? "rgba(255,255,255,0.48)" : skin.breast;
-c.beginPath(); c.ellipse(4, 5.2, 8.8, 4.0, -0.15, 0, Math.PI * 2); c.fill();
+c.strokeStyle = isAwakened ? "rgba(255,255,255,0.92)" : "rgba(255,255,255,0.58)"; c.lineWidth = isAwakened ? 1.6 : 1.3;
+c.beginPath(); c.moveTo(-10, -3); c.quadraticCurveTo(2, -8.5, headX - 2, headY - 3); c.stroke();
+if (bt !== "owl" && bt !== "dragon" && bt !== "toucan" && bt !== "kingfisher") {
+c.fillStyle = isAwakened ? "rgba(255,255,255,0.5)" : skin.breast;
+c.beginPath(); c.ellipse(4, 5.2, 8.6, 3.8, -0.15, 0, Math.PI * 2); c.fill();
 }
 if (skin.pattern === "galaxy") {
-c.fillStyle = "#ffffff";
-c.beginPath(); c.arc(-4, -1, 1.0, 0, Math.PI * 2); c.arc(3, 2, 0.9, 0, Math.PI * 2); c.arc(8, -2, 0.8, 0, Math.PI * 2); c.fill();
+c.fillStyle = "#ffffff"; c.beginPath(); c.arc(-4, -1, 1.0, 0, Math.PI * 2); c.arc(3, 2, 0.9, 0, Math.PI * 2); c.arc(8, -2, 0.8, 0, Math.PI * 2); c.fill();
 } else if (skin.pattern === "spotted") {
-c.fillStyle = "rgba(15,23,42,0.34)";
-c.beginPath(); c.arc(-2, 4, 1.3, 0, Math.PI * 2); c.arc(3, 6, 1.2, 0, Math.PI * 2); c.arc(7, 3, 1.1, 0, Math.PI * 2); c.fill();
+c.fillStyle = "rgba(15,23,42,0.34)"; c.beginPath(); c.arc(-2, 4, 1.3, 0, Math.PI * 2); c.arc(3, 6, 1.2, 0, Math.PI * 2); c.arc(7, 3, 1.1, 0, Math.PI * 2); c.fill();
 } else if (skin.pattern === "barred") {
-c.strokeStyle = "rgba(15,23,42,0.32)"; c.lineWidth = 1.2;
-c.beginPath(); c.moveTo(0, 2); c.lineTo(6, 4); c.moveTo(-3, 5); c.lineTo(4, 7); c.stroke();
+c.strokeStyle = "rgba(15,23,42,0.32)"; c.lineWidth = 1.2; c.beginPath(); c.moveTo(0, 2); c.lineTo(6, 4); c.moveTo(-3, 5); c.lineTo(4, 7); c.stroke();
 }
-c.save();
-c.translate(headX, headY);
+c.save(); c.translate(headX, headY);
+c.rotate(Math.max(-0.22, Math.min(0.18, -(curVy || 0) * 0.0005)));
 if (skin.crest === "flame") {
 c.fillStyle = "#f97316"; c.beginPath(); c.moveTo(-4, -4); c.lineTo(-12, -14); c.lineTo(-3, -8); c.lineTo(0, -16); c.lineTo(3, -3); c.closePath(); c.fill();
 c.fillStyle = "#fef08a"; c.beginPath(); c.moveTo(-3, -5); c.lineTo(-1, -11); c.lineTo(2, -4); c.closePath(); c.fill();
 } else if (skin.crest === "swallow" || skin.crest === "plume") {
 c.fillStyle = skin.wingTop; c.beginPath(); c.moveTo(-2, -4); c.quadraticCurveTo(-13, -12, -19, -6); c.quadraticCurveTo(-8, -5, 1, -3); c.closePath(); c.fill();
+} else if (skin.crest === "kingCrest") {
+c.fillStyle = "#0284c7"; c.beginPath(); c.moveTo(-2, -5); c.lineTo(-15, -13); c.lineTo(-9, -6); c.lineTo(-16, -5); c.lineTo(-5, -2); c.closePath(); c.fill();
+} else if (skin.crest === "swanTiara") {
+c.fillStyle = "#fef08a"; c.strokeStyle = "#38bdf8"; c.lineWidth = 1.1;
+c.beginPath(); c.moveTo(-5, -4); c.lineTo(-6, -12); c.lineTo(-2, -8); c.lineTo(0, -14); c.lineTo(2, -8); c.lineTo(5, -11); c.lineTo(4, -4); c.closePath(); c.fill(); c.stroke();
+} else if (skin.crest === "valkyrieHelm") {
+c.fillStyle = "#fef08a"; c.strokeStyle = "#e879f9"; c.lineWidth = 1.2;
+c.beginPath(); c.moveTo(-5, -4); c.lineTo(-16, -14); c.lineTo(-9, -5); c.lineTo(-14, -1); c.lineTo(-4, -1); c.closePath(); c.fill(); c.stroke();
+c.fillStyle = "#ffffff"; c.beginPath(); c.arc(0, -8, 2.2, 0, Math.PI * 2); c.fill();
+} else if (skin.crest === "rubyThroat") {
+c.fillStyle = "#34d399"; c.beginPath(); c.moveTo(-2, -4); c.quadraticCurveTo(-9, -10, -13, -5); c.quadraticCurveTo(-6, -4, 0, -3); c.closePath(); c.fill();
 } else if (skin.crest === "horns" || skin.crest === "demonHorns") {
 c.fillStyle = isAwakened ? "#fef08a" : (skin.crest === "demonHorns" ? "#1c1917" : "#fef08a");
 c.strokeStyle = isAwakened ? "#ffffff" : (skin.crest === "demonHorns" ? "#f97316" : "#713f12"); c.lineWidth = 1.3;
-c.beginPath(); c.moveTo(-3, -4); c.quadraticCurveTo(-13, isAwakened ? -19 : -15, -19, -13); c.lineTo(1, -3); c.closePath(); c.fill(); c.stroke();
+c.beginPath(); c.moveTo(-3, -4); c.quadraticCurveTo(-13, -17, -20, -14); c.lineTo(1, -3); c.closePath(); c.fill(); c.stroke();
 } else if (skin.crest === "scarf") {
-c.fillStyle = "#ef4444"; c.beginPath(); c.moveTo(-7, 3); c.quadraticCurveTo(-24, -6 + tw, -36, -2 + tw); c.lineTo(-34, 3 + tw); c.quadraticCurveTo(-20, 1, -7, 7); c.closePath(); c.fill();
+c.fillStyle = "#ef4444"; c.beginPath(); c.moveTo(-7, 3); c.quadraticCurveTo(-25, -7 + tw, -39, -2 + tw); c.lineTo(-37, 3 + tw); c.quadraticCurveTo(-20, 1, -7, 7); c.closePath(); c.fill();
 } else if (skin.crest === "wizardHat") {
 c.fillStyle = "#4c1d95"; c.strokeStyle = "#fde047"; c.lineWidth = 1.3;
-c.beginPath(); c.ellipse(-1, -5, 10, 2.8, -0.1, 0, Math.PI * 2); c.fill(); c.stroke();
-c.beginPath(); c.moveTo(-7, -5); c.lineTo(-3, -18); c.lineTo(4, -5); c.closePath(); c.fill(); c.stroke();
+c.beginPath(); c.ellipse(-1, -6, 11, 2.8, -0.1, 0, Math.PI * 2); c.fill(); c.stroke();
+c.beginPath(); c.moveTo(-7, -6); c.lineTo(-3, -20); c.lineTo(5, -6); c.closePath(); c.fill(); c.stroke();
+c.fillStyle = "#fef08a"; c.beginPath(); c.arc(-3, -20, 1.8, 0, Math.PI * 2); c.fill();
 } else if (skin.crest === "halo") {
-c.strokeStyle = isAwakened ? "#ffffff" : "#fde047"; c.lineWidth = isAwakened ? 2.6 : 2.1;
-c.beginPath(); c.ellipse(-2, -11, isAwakened ? 11.5 : 8.8, 3.0, 0, 0, Math.PI * 2); c.stroke();
+c.strokeStyle = isAwakened ? "#ffffff" : "#fde047"; c.lineWidth = isAwakened ? 2.2 : 2.0;
+c.beginPath(); c.ellipse(-2, -11, 9.2, 2.8, 0, 0, Math.PI * 2); c.stroke();
 } else if (skin.crest === "bolt") {
 c.fillStyle = "#facc15"; c.beginPath(); c.moveTo(-2, -15); c.lineTo(-6, -8); c.lineTo(-2, -8); c.lineTo(-4, -3); c.lineTo(3, -9); c.lineTo(-1, -9); c.closePath(); c.fill();
 } else if (skin.crest === "starCrown") {
-c.fillStyle = isAwakened ? "#ffffff" : "#fde047"; c.beginPath(); c.arc(-2, -10, isAwakened ? 4.2 : 3.2, 0, Math.PI * 2); c.fill();
-c.strokeStyle = isAwakened ? "#f472b6" : "#38bdf8"; c.lineWidth = 1.5; c.beginPath(); c.ellipse(-2, -10, isAwakened ? 10 : 7.5, 2.5, -0.2, 0, Math.PI * 2); c.stroke();
+c.fillStyle = isAwakened ? "#ffffff" : "#fde047"; c.beginPath(); c.arc(-2, -10, 3.2, 0, Math.PI * 2); c.fill();
+c.strokeStyle = isAwakened ? "#f472b6" : "#38bdf8"; c.lineWidth = 1.5; c.beginPath(); c.ellipse(-2, -10, 8.2, 2.4, -0.2, 0, Math.PI * 2); c.stroke();
 } else if (skin.crest === "owlEars") {
 c.fillStyle = skin.wingTop;
-c.beginPath(); c.moveTo(-5, -5); c.lineTo(-10, -14); c.lineTo(-1, -7); c.closePath(); c.fill();
-c.beginPath(); c.moveTo(0, -6); c.lineTo(3, -14); c.lineTo(5, -5); c.closePath(); c.fill();
+c.beginPath(); c.moveTo(-6, -7); c.lineTo(-12, -17); c.lineTo(-1, -9); c.closePath(); c.fill();
+c.beginPath(); c.moveTo(0, -8); c.lineTo(4, -17); c.lineTo(6, -7); c.closePath(); c.fill();
 } else if (skin.crest === "peacockCrown") {
 c.strokeStyle = "#fef08a"; c.lineWidth = 1.3;
-for (let k = -1; k <= 1; k++) {
-c.beginPath(); c.moveTo(-2, -5); c.lineTo(-6 + k * 4.5, -16 + Math.abs(k) * 2); c.stroke();
-c.fillStyle = k === 0 ? "#f43f5e" : "#2dd4bf";
-c.beginPath(); c.arc(-6 + k * 4.5, -16 + Math.abs(k) * 2, 2.2, 0, Math.PI * 2); c.fill();
-}
+for (let k = -1; k <= 1; k++) { c.beginPath(); c.moveTo(-2, -5); c.lineTo(-6 + k * 4.5, -16 + Math.abs(k) * 2); c.stroke(); c.fillStyle = k === 0 ? "#f43f5e" : "#2dd4bf"; c.beginPath(); c.arc(-6 + k * 4.5, -16 + Math.abs(k) * 2, 2.2, 0, Math.PI * 2); c.fill(); }
 } else if (skin.crest === "moonCrown") {
-c.fillStyle = "#fef9c3";
-c.beginPath(); c.arc(-2, -12, 6.2, 0, Math.PI * 2); c.fill();
-c.fillStyle = "#1e1b4b";
-c.beginPath(); c.arc(0.5, -13.5, 5.2, 0, Math.PI * 2); c.fill();
+c.fillStyle = "#fef9c3"; c.beginPath(); c.arc(-2, -12, 5.8, 0, Math.PI * 2); c.fill();
+c.fillStyle = "#1e1b4b"; c.beginPath(); c.arc(0.5, -13.5, 4.9, 0, Math.PI * 2); c.fill();
 } else if (skin.crest === "sunCrown") {
 c.fillStyle = "#fde047";
-for (let k = 0; k < 5; k++) {
-const a = -2.4 + k * 0.48;
-c.beginPath(); c.moveTo(-2, -5); c.lineTo(-2 + Math.cos(a) * 14, -5 + Math.sin(a) * 14); c.lineTo(-2 + Math.cos(a + 0.25) * 7, -5 + Math.sin(a + 0.25) * 7); c.closePath(); c.fill();
-}
-c.fillStyle = "#10b981"; c.beginPath(); c.arc(-2, -7, 2.8, 0, Math.PI * 2); c.fill();
+for (let k = 0; k < 5; k++) { const a = -2.4 + k * 0.48; c.beginPath(); c.moveTo(-2, -5); c.lineTo(-2 + Math.cos(a) * 13, -5 + Math.sin(a) * 13); c.lineTo(-2 + Math.cos(a + 0.25) * 6.5, -5 + Math.sin(a + 0.25) * 6.5); c.closePath(); c.fill(); }
+c.fillStyle = "#10b981"; c.beginPath(); c.arc(-2, -7, 2.6, 0, Math.PI * 2); c.fill();
 }
 const bk = skin.beakType || "songbird";
 c.fillStyle = isAwakened ? "#fef08a" : skin.beak;
-c.strokeStyle = "rgba(18, 28, 52, 0.8)"; c.lineWidth = 1.4;
-if (bk === "spear") {
-c.beginPath(); c.moveTo(3, -2); c.lineTo(18, -0.5); c.lineTo(3, 2.2); c.closePath(); c.fill(); c.stroke();
+c.strokeStyle = "rgba(18, 28, 52, 0.82)"; c.lineWidth = 1.4;
+if (bk === "toucan") {
+const tg = c.createLinearGradient(3, -5, 24, 5);
+tg.addColorStop(0, "#facc15"); tg.addColorStop(0.5, "#fb923c"); tg.addColorStop(0.85, "#ef4444"); tg.addColorStop(1, "#0f172a");
+c.fillStyle = tg;
+c.beginPath(); c.moveTo(4, -5.5); c.quadraticCurveTo(22, -6.5, 25, 2.5); c.quadraticCurveTo(15, 5.2, 4, 4.2); c.closePath(); c.fill(); c.stroke();
+} else if (bk === "needle") {
+c.strokeStyle = "#0f172a"; c.lineWidth = 1.8; c.lineCap = "round";
+c.beginPath(); c.moveTo(4, -0.5); c.lineTo(22, -1.5); c.stroke();
+} else if (bk === "swan") {
+c.beginPath(); c.moveTo(3, -2.2); c.quadraticCurveTo(13, -2.5, 14.5, 1.5); c.quadraticCurveTo(9, 3.2, 3, 2.2); c.closePath(); c.fill(); c.stroke();
+c.fillStyle = "#0f172a"; c.beginPath(); c.arc(4.5, -1.2, 1.7, 0, Math.PI * 2); c.fill();
+} else if (bk === "spear") {
+c.beginPath(); c.moveTo(3, -2); c.lineTo(19, -0.5); c.lineTo(3, 2.2); c.closePath(); c.fill(); c.stroke();
 } else if (bk === "hooked") {
-c.beginPath(); c.moveTo(3.5, -2.5); c.quadraticCurveTo(12, -3, 13.5, 2.5); c.quadraticCurveTo(9, 0.5, 3, 2.2); c.closePath(); c.fill(); c.stroke();
+c.beginPath(); c.moveTo(3.5, -2.5); c.quadraticCurveTo(12.5, -3.2, 14, 3); c.quadraticCurveTo(9, 0.5, 3, 2.2); c.closePath(); c.fill(); c.stroke();
 } else if (bk === "owl") {
-c.beginPath(); c.moveTo(4, -1); c.lineTo(9.5, 1.5); c.lineTo(4.5, 3.8); c.closePath(); c.fill(); c.stroke();
+c.beginPath(); c.moveTo(4, -0.5); c.lineTo(9.5, 2.2); c.lineTo(4.5, 4.4); c.closePath(); c.fill(); c.stroke();
 } else if (bk === "dragon") {
-c.beginPath(); c.moveTo(3, -3.5); c.lineTo(14.5, -1.5); c.lineTo(12.5, 2.5); c.lineTo(3, 2.8); c.closePath(); c.fill(); c.stroke();
+c.beginPath(); c.moveTo(3, -3.5); c.lineTo(15, -1.5); c.lineTo(13, 2.8); c.lineTo(3, 3.0); c.closePath(); c.fill(); c.stroke();
+c.strokeStyle = "rgba(15,23,42,0.7)"; c.lineWidth = 1; c.beginPath(); c.moveTo(5, 0.5); c.lineTo(13.5, 0.5); c.stroke();
 } else {
 c.beginPath(); c.moveTo(3.5, -1.2); c.quadraticCurveTo(12, 0, 13.2, 2.5); c.quadraticCurveTo(8, 4.4, 3, 3.4); c.closePath(); c.fill(); c.stroke();
 }
@@ -1446,43 +1634,35 @@ if (skin.crest === "visor") {
 c.fillStyle = "#22d3ee"; c.strokeStyle = "#ecfeff"; c.lineWidth = 1.3;
 drawRoundRect(c, -4, -3.2, 9.5, 4.6, 2.2); c.fill(); c.stroke();
 } else if (isBlinking) {
-c.strokeStyle = "#0f172a"; c.lineWidth = 1.8;
-c.beginPath(); c.arc(0, 0, 3, Math.PI * 1.1, Math.PI * 1.9); c.stroke();
+c.strokeStyle = "#0f172a"; c.lineWidth = 1.8; c.beginPath(); c.arc(0, 0, 3, Math.PI * 1.1, Math.PI * 1.9); c.stroke();
 } else {
-const er = bt === "owl" ? 4.3 : 3.4;
-c.fillStyle = "#ffffff"; c.beginPath(); c.ellipse(0, 0, er, er * 1.06, 0, 0, Math.PI * 2); c.fill();
+const er = bt === "owl" ? 4.8 : 3.4;
+c.fillStyle = "#ffffff"; c.beginPath(); c.ellipse(0, 0, er, er * 1.05, 0, 0, Math.PI * 2); c.fill();
 const eyeGrad = c.createRadialGradient(0.6, -0.8, 0.5, 0.6, 0, er * 0.78);
 eyeGrad.addColorStop(0, "#ffffff"); eyeGrad.addColorStop(0.28, isAwakened ? "#fde047" : skin.eye); eyeGrad.addColorStop(1, "#0f172a");
 c.fillStyle = eyeGrad; c.beginPath(); c.ellipse(0.6, 0, er * 0.68, er * 0.75, 0, 0, Math.PI * 2); c.fill();
-c.fillStyle = "#ffffff";
-c.beginPath(); c.arc(1.5, -1.2, 1.05, 0, Math.PI * 2); c.fill();
+c.fillStyle = "#ffffff"; c.beginPath(); c.arc(1.5, -1.2, 1.05, 0, Math.PI * 2); c.fill();
 c.beginPath(); c.arc(-0.2, 1.1, 0.5, 0, Math.PI * 2); c.fill();
-if (bt === "raptor" || bt === "dragon") {
-c.strokeStyle = "rgba(15,23,42,0.85)"; c.lineWidth = 1.8;
-c.beginPath(); c.moveTo(-4, -3.4); c.lineTo(4.2, -1.8); c.stroke();
+if (bt === "raptor" || bt === "dragon" || bt === "kingfisher") {
+c.strokeStyle = "rgba(15,23,42,0.88)"; c.lineWidth = 1.85; c.beginPath(); c.moveTo(-4.2, -3.5); c.lineTo(4.5, -1.7); c.stroke();
 }
 }
 c.restore();
-drawAnimeWing(c, skin, stroke, false, smear, isAwakened, animTime, 0);
+drawAnimeWing(c, skin, stroke, false, smear, isAwakened, animTime, 0, tipLag);
 if (hasShield) {
 if (bird.shieldStyle === "hex") {
-c.save(); c.rotate(animTime * 1.6);
-c.strokeStyle = "#bae6fd"; c.fillStyle = "rgba(125,211,252,0.16)"; c.lineWidth = 2.4;
+c.save(); c.rotate(animTime * 1.6); c.strokeStyle = "#bae6fd"; c.fillStyle = "rgba(125,211,252,0.16)"; c.lineWidth = 2.4;
 c.beginPath(); for (let k = 0; k < 6; k++) { const a = k * Math.PI / 3; if (k === 0) c.moveTo(Math.cos(a) * 28, Math.sin(a) * 28); else c.lineTo(Math.cos(a) * 28, Math.sin(a) * 28); }
 c.closePath(); c.fill(); c.stroke(); c.restore();
 } else if (bird.shieldStyle === "pearl") {
 const pg = c.createRadialGradient(-8, -8, 4, 0, 0, 29);
 pg.addColorStop(0, "rgba(255,255,255,0.42)"); pg.addColorStop(0.6, "rgba(103,232,249,0.16)"); pg.addColorStop(1, "rgba(244,114,182,0.45)");
-c.fillStyle = pg; c.strokeStyle = "#e0f2fe"; c.lineWidth = 2;
-c.beginPath(); c.arc(2, 0, 27, 0, Math.PI * 2); c.fill(); c.stroke();
+c.fillStyle = pg; c.strokeStyle = "#e0f2fe"; c.lineWidth = 2; c.beginPath(); c.arc(2, 0, 27, 0, Math.PI * 2); c.fill(); c.stroke();
 } else if (bird.shieldStyle === "jade" || bird.shieldStyle === "worldTree") {
-c.strokeStyle = "#34d399"; c.fillStyle = "rgba(16,185,129,0.16)"; c.lineWidth = 2.6;
-c.beginPath(); c.arc(2, 0, 28, 0, Math.PI * 2); c.fill(); c.stroke();
-c.strokeStyle = "#fde047"; c.lineWidth = 1.6; c.setLineDash([6, 4]);
-c.beginPath(); c.arc(2, 0, 32, animTime * 3, animTime * 3 + Math.PI * 2); c.stroke(); c.setLineDash([]);
+c.strokeStyle = "#34d399"; c.fillStyle = "rgba(16,185,129,0.16)"; c.lineWidth = 2.6; c.beginPath(); c.arc(2, 0, 28, 0, Math.PI * 2); c.fill(); c.stroke();
+c.strokeStyle = "#fde047"; c.lineWidth = 1.6; c.setLineDash([6, 4]); c.beginPath(); c.arc(2, 0, 32, animTime * 3, animTime * 3 + Math.PI * 2); c.stroke(); c.setLineDash([]);
 } else if (bird.shieldStyle === "obsidian") {
-c.strokeStyle = "#f97316"; c.fillStyle = "rgba(239,68,68,0.16)"; c.lineWidth = 2.8;
-c.beginPath(); c.arc(2, 0, 28, 0, Math.PI * 2); c.fill(); c.stroke();
+c.strokeStyle = "#f97316"; c.fillStyle = "rgba(239,68,68,0.16)"; c.lineWidth = 2.8; c.beginPath(); c.arc(2, 0, 28, 0, Math.PI * 2); c.fill(); c.stroke();
 } else {
 c.strokeStyle = "rgba(125, 211, 252, 0.9)"; c.fillStyle = "rgba(56, 189, 248, 0.14)"; c.lineWidth = 2.4;
 c.beginPath(); c.ellipse(2, 0, 27, 20, 0, 0, Math.PI * 2); c.fill(); c.stroke();
@@ -1497,7 +1677,12 @@ if (isAwakened) c.scale(1.25, 1.25);
 c.fillStyle = isAwakened ? "rgba(254,240,138,0.36)" : "rgba(255,255,255,0.2)";
 c.beginPath(); c.arc(0, 0, isAwakened ? 14 : 11, 0, Math.PI * 2); c.fill();
 const wf = Math.sin(ph * 15 + idx) * 3.2;
-if (type === "mythicPeafowl") {
+if (type === "mythicValkyrie") {
+c.rotate(ph * 2.4 + idx * 3.14);
+c.fillStyle = "#fef08a"; c.strokeStyle = "#e879f9"; c.lineWidth = 1.2;
+c.beginPath(); c.moveTo(0, -10); c.lineTo(3, -1); c.lineTo(0, 9); c.lineTo(-3, -1); c.closePath(); c.fill(); c.stroke();
+c.fillStyle = "#ffffff"; c.beginPath(); c.arc(0, -1, 2.2, 0, Math.PI * 2); c.fill();
+} else if (type === "mythicPeafowl") {
 const h = (ph * 120 + idx * 120) % 360;
 c.fillStyle = "hsl(" + h + ",95%,68%)"; c.beginPath(); c.ellipse(-7, 0, 7, 4.5, 0, 0, Math.PI * 2); c.fill();
 c.fillStyle = "#2dd4bf"; c.beginPath(); c.ellipse(1, 0, 6.5, 5, 0, 0, Math.PI * 2); c.fill();
@@ -1569,6 +1754,8 @@ elEqS1T.textContent = sk.skill1.icon + " " + sk.skill1.name;
 elEqS1D.textContent = sk.skill1.desc;
 elEqS2T.textContent = sk.skill2.icon + " " + sk.skill2.name;
 elEqS2D.textContent = sk.skill2.desc;
+const elEqPass = document.getElementById("eq-bird-passive");
+if (elEqPass) elEqPass.textContent = getTierStats(sk).badge + " • " + getTierStats(sk).passive;
 elEqPortrait.innerHTML = "";
 elEqPortrait.appendChild(makeBirdThumbCanvas(sk, 58));
 const eggReady = !!(save.activeEgg && save.activeEgg.prog >= save.activeEgg.goal);
@@ -1681,6 +1868,7 @@ const info = document.createElement("div"); info.className = "item-info";
 info.innerHTML =
 '<div class="item-name-row"><span class="item-name">' + skin.name + '</span><span class="tier-badge tb-' + skin.tier + '">' + skin.tier + '</span>' + (owned ? ('<span class="lv-pill">Lv.' + getBirdLevel(skin.id) + '</span>') : '') + '</div>' +
 '<div class="item-desc">' + skin.desc + '</div>' +
+'<div class="skill-tag" style="margin-top:3px;border-color:rgba(134,239,172,.38);color:#bbf7d0;"><strong>' + getTierStats(skin).badge + '</strong> • ' + getTierStats(skin).passive + '</div>' +
 '<div class="skill-tags"><div class="skill-tag"><strong>' + skin.skill1.icon + ' ' + skin.skill1.name + ':</strong> ' + skin.skill1.desc + '</div><div class="skill-tag s2"><strong>' + skin.skill2.icon + ' ' + skin.skill2.name + ':</strong> ' + skin.skill2.desc + '</div>' + awkHtml + '</div>';
 const ctrls = document.createElement("div"); ctrls.className = "item-controls";
 const actBtn = document.createElement("button");
@@ -1772,7 +1960,9 @@ const isWildB = selParentB === "wild_spirit";
 const pB = isWildB ? null : getSkin(selParentB);
 const headTxt = document.createElement("div");
 headTxt.style.cssText = "font-size:11px;font-weight:900;color:#e9d5ff;";
-headTxt.textContent = "Tap either Bird Portrait to pick Parents • Mixes Anatomy + Skills!";
+const normOdds = getBreedOdds(pA, pB, "normal");
+const prismOdds = getBreedOdds(pA, pB, "prism");
+headTxt.innerHTML = 'Tap portraits to pick Parents • <span style="color:#fde047">Leg ' + normOdds[3].toFixed(1) + '%</span> • <span style="color:#fda4af">Myth ' + normOdds[4].toFixed(1) + '%</span> <span style="color:#94a3b8">(Prism: ' + prismOdds[4].toFixed(1) + '%)</span>';
 elNestIncubator.appendChild(headTxt);
 const row = document.createElement("div"); row.className = "visual-breed-row";
 const slotA = document.createElement("div"); slotA.className = "parent-slot";
@@ -1813,7 +2003,7 @@ icon.addEventListener("click", () => SFX.flap(hyb));
 const info = document.createElement("div"); info.className = "item-info";
 info.innerHTML =
 '<div class="item-name-row"><span class="item-name">' + hyb.name + '</span><span class="tier-badge tb-' + hyb.tier + '">' + hyb.tier + '</span>' + (hyb.shiny ? '<span class="shiny-pill">SHINY</span>' : '') + '<span class="lv-pill">Lv.' + lv + '</span></div>' +
-'<div class="item-desc">' + hyb.desc + '</div>' +
+'<div class="item-desc">' + hyb.desc + '</div><div class="skill-tag" style="margin-top:3px;border-color:rgba(134,239,172,.35);color:#bbf7d0;"><strong>' + getTierStats(hyb).badge + '</strong> • ' + getTierStats(hyb).passive + '</div>' +
 '<div class="skill-tags"><div class="skill-tag"><strong>' + hyb.skill1.icon + ' ' + hyb.skill1.name + '</strong></div><div class="skill-tag s2"><strong>' + hyb.skill2.icon + ' ' + hyb.skill2.name + '</strong></div></div>';
 const ctrls = document.createElement("div"); ctrls.className = "item-controls";
 const eqBtn = document.createElement("button");
@@ -2071,7 +2261,11 @@ bird.flapBoost = 0; bird.smearTimer = 0; bird.invuln = 0; bird.tempShield = 0; b
 compState[0].x = bird.x - 36; compState[0].y = bird.y - 16;
 compState[1].x = bird.x - 36; compState[1].y = bird.y + 18;
 bird.hasArmor = false; runPowerMagnet = false; runPowerDouble = false;
-if (save.autoArmor && save.armorStock > 0) { save.armorStock--; bird.hasArmor = true; }
+const runSkin = getSkin(save.equippedSkin);
+const runTS = getTierStats(runSkin);
+mythicShieldTimer = runTS.shieldRegen || 0;
+if (runTS.shieldStart) { bird.hasArmor = true; bird.shieldStyle = runSkin.tier === "mythical" ? "worldTree" : "pearl"; }
+else if (save.autoArmor && save.armorStock > 0) { save.armorStock--; bird.hasArmor = true; }
 if (save.autoMagnet && save.magnetStock > 0) { save.magnetStock--; runPowerMagnet = true; }
 if (save.autoDouble && save.doubleStock > 0) { save.doubleStock--; runPowerDouble = true; }
 persist();
@@ -2110,7 +2304,7 @@ function flap() {
 if (state === STATES.READY) showScreen(STATES.PLAYING);
 if (state !== STATES.PLAYING) return;
 const skin = getSkin(save.equippedSkin);
-bird.vy = activeBuffs.glide > 0 ? FLAP_VEL * 0.78 : FLAP_VEL;
+const tsFlap = getTierStats(skin); bird.vy = (activeBuffs.glide > 0 ? FLAP_VEL * 0.78 : FLAP_VEL) * tsFlap.flapMult;
 bird.flapBoost = 1.0; bird.smearTimer = 0.16; bird.wingCycle = 0.5;
 SFX.flap(skin); spawnFlapFeathers(skin, 4);
 if (awakened) spawnParticles(bird.x - 10, bird.y + 6, ["#ffffff", "#fef08a", "#38bdf8", "#f472b6"], 8, 100, false);
@@ -2146,7 +2340,7 @@ return cleared;
 }
 function addFever(amount) {
 if (feverTimer > 0) return;
-const mult = 1 + (save.upgrades.fever || 0) * 0.18;
+const mult = (1 + (save.upgrades.fever || 0) * 0.18) * getTierStats(getSkin(save.equippedSkin)).feverMult;
 feverVal = Math.min(100, feverVal + amount * mult);
 elFeverFill.style.width = feverVal + "%";
 if (feverVal >= 100) {
@@ -2187,7 +2381,7 @@ showSkillBanner("⚠️ " + boss.name + " DESCENDS! ⚠️");
 }
 function damageBoss(rawDmg) {
 if (!boss) return;
-const mult = 1 + (save.upgrades.bossDmg || 0) * 0.18 + (awakened ? 0.25 : 0);
+const tsDmg = getTierStats(getSkin(save.equippedSkin)).dmgMult; const mult = tsDmg * (1 + (save.upgrades.bossDmg || 0) * 0.18 + (awakened ? 0.25 : 0));
 const dmg = Math.round(rawDmg * mult);
 boss.hp = Math.max(0, boss.hp - dmg);
 boss.hitFlash = 0.13;
@@ -2415,6 +2609,54 @@ for (let k = 0; k < 12; k++) coins.push({ x: bird.x + 40 + k * 24, y: 100 + (k %
 skillEffects.push({ kind: "worldTreeGlow", life: 1.8, maxLife: 1.8 });
 addPopup(WORLD_W / 2, 155, "🌳 WORLD-TREE BLESSING!", "#86efac", 1.25);
 flashAlpha = 0.38; break;
+case "nectarZip":
+activeBuffs.dash = Math.max(activeBuffs.dash, sk.dur); bird.invuln = Math.max(bird.invuln, sk.dur + 0.3);
+dashClearRadius = sk.clearR; dashKillBonus = sk.bonus; addFever(18);
+activeSkillVisual = { kind: "lotusBloom", life: sk.dur, maxLife: sk.dur };
+shockwaves.push({ x: bird.x, y: bird.y, r: 8, maxR: 95, color: "#34d399", life: 0.4, maxLife: 0.4 }); break;
+case "pollenCloud":
+activeBuffs.slowmo = Math.max(activeBuffs.slowmo, sk.dur); activeBuffs.hyperMagnet = Math.max(activeBuffs.hyperMagnet, sk.dur);
+skillEffects.push({ kind: "pollenMist", life: sk.dur, maxLife: sk.dur }); break;
+case "fruitVolley":
+for (let i = 0; i < 4; i++) {
+projectiles.push({ kind: "fruitOrb", x: bird.x + 18, y: bird.y, vx: 310 + i * 35, vy: -190 + i * 95, r: 10, rot: i, color: ["#fb923c", "#facc15", "#4ade80", "#f43f5e"][i], bonus: sk.bonus, dmg: 16, life: 2.1, bounce: true });
+} break;
+case "canopyBreeze":
+activeBuffs.glide = Math.max(activeBuffs.glide, sk.dur); bird.vy = Math.min(bird.vy, -140);
+skillEffects.push({ kind: "leafCyclone", life: sk.dur, maxLife: sk.dur, bonus: 3 }); break;
+case "aquaLance":
+skillEffects.push({ kind: "aquaLance", x: bird.x + 15, y: bird.y, vx: 520, life: sk.dur, maxLife: sk.dur, bonus: sk.bonus });
+shakeTimer = 0.18; break;
+case "rippleShield":
+bird.tempShield = Math.max(bird.tempShield, sk.dur); bird.shieldStyle = "pearl"; updateHudBadges();
+for (let k = 0; k < 6; k++) coins.push({ x: bird.x + 55 + k * 28, y: Math.max(85, Math.min(PLAY_H - 95, bird.y + Math.sin(k * 1.1) * 55)), r: 10, phase: k * 0.5 });
+shockwaves.push({ x: bird.x, y: bird.y, r: 12, maxR: 125, color: "#38bdf8", life: 0.5, maxLife: 0.5 }); break;
+case "mirrorSwan":
+skillEffects.push({ kind: "mirrorSwan", life: sk.dur, maxLife: sk.dur, fireCd: 0.25, bonus: sk.bonus });
+addPopup(bird.x + 20, bird.y - 24, "💎 CRYSTAL TWIN!", "#bae6fd", 1.1); break;
+case "swanLake":
+activeBuffs.slowmo = Math.max(activeBuffs.slowmo, sk.dur);
+skillEffects.push({ kind: "swanLake", life: 1.6, maxLife: 1.6, bonus: sk.bonus });
+clearCreaturesInRadius(WORLD_W / 2, PLAY_H / 2, 460, sk.bonus, "#bae6fd");
+flashAlpha = 0.34; break;
+case "maelstromVortex":
+skillEffects.push({ kind: "maelstrom", x: bird.x + 30, vx: 230, life: sk.dur, maxLife: sk.dur, bonus: sk.bonus });
+shakeTimer = 0.22; break;
+case "skyAnchor":
+activeBuffs.slowmo = Math.max(activeBuffs.slowmo, sk.dur); activeBuffs.glide = Math.max(activeBuffs.glide, sk.dur * 0.7);
+for (let k = 0; k < 10; k++) coins.push({ x: bird.x + 50 + k * 24, y: 110 + (k % 3) * 110, r: 10, phase: k * 0.45 });
+addPopup(WORLD_W / 2, 150, "⚓ +10 SKY COINS!", "#fde047", 1.2); break;
+case "valkyrieSwords":
+for (let s = 0; s < 6; s++) {
+projectiles.push({ kind: "starSword", x: 95 + s * 52, y: -30 - s * 28, vx: 25, vy: 450, r: 13, rot: 0, color: s % 2 ? "#f0abfc" : "#fef08a", bonus: sk.bonus, dmg: 22, life: 2.0 });
+}
+flashAlpha = 0.42; shakeTimer = 0.26; break;
+case "astralSanctuary":
+activeBuffs.phase = Math.max(activeBuffs.phase, sk.dur); activeBuffs.surge = Math.max(activeBuffs.surge, sk.dur);
+bird.tempShield = Math.max(bird.tempShield, sk.dur + 2); bird.shieldStyle = "worldTree"; updateHudBadges();
+addFever(45);
+activeSkillVisual = { kind: "astralDome", life: sk.dur, maxLife: sk.dur };
+flashAlpha = 0.38; break;
 }
 syncSkillButtonsUI();
 }
@@ -2586,7 +2828,7 @@ if (st.life <= 0) shootingStars.splice(i, 1);
 }
 const slowFactor = activeBuffs.slowmo > 0 ? 0.54 : 1.0;
 const dashBoost = activeBuffs.dash > 0 ? 1.55 : 1.0;
-const worldSpeed = (BASE_SPEED + Math.min(score, 60) * 1.15) * slowFactor * dashBoost;
+const curTS = getTierStats(getSkin(save.equippedSkin)); const worldSpeed = (BASE_SPEED + Math.min(score, 60) * 1.15) * curTS.speedMult * slowFactor * dashBoost;
 updateLivingWorld(dt, state === STATES.PLAYING ? worldSpeed : BASE_SPEED * 0.35);
 if (state === STATES.GARDEN) {
 mtnFarOffset = (mtnFarOffset + 6 * dt) % WORLD_W;
@@ -2606,9 +2848,13 @@ if (state === STATES.MENU || state === STATES.SHOP || state === STATES.NEST || s
 mtnFarOffset = (mtnFarOffset + 12 * dt) % WORLD_W;
 mtnNearOffset = (mtnNearOffset + 28 * dt) % WORLD_W;
 seaOffset = (seaOffset + 48 * dt) % 48;
-bird.wingCycle += dt * 7.5; bird.flapBoost = Math.max(0, bird.flapBoost - dt * 3);
-bird.y = PLAY_H * 0.43 + Math.sin(timeElapsed * 3.2) * 10;
-bird.rot = Math.cos(timeElapsed * 3.2) * 0.08;
+bird.wingCycle += dt * (bird.flapBoost > 0.1 ? 14 : 7.5);
+bird.flapBoost = Math.max(0, bird.flapBoost - dt * 2.8);
+const targetX = state === STATES.MENU ? 202 : 112;
+const targetY = (state === STATES.MENU ? 256 : PLAY_H * 0.43) + Math.sin(timeElapsed * 2.8) * 11;
+bird.x += (targetX - bird.x) * Math.min(1, dt * 6);
+bird.y += (targetY - bird.y) * Math.min(1, dt * 6);
+bird.rot = Math.cos(timeElapsed * 2.8) * 0.08 - bird.flapBoost * 0.25;
 updateCompanions(dt);
 }
 if (state === STATES.PLAYING) {
@@ -2624,7 +2870,7 @@ if (bird.tempShield > 0) { bird.tempShield = Math.max(0, bird.tempShield - dt); 
 if (anyBuff || elOrbBars.children.length > 0) updateOrbHUD();
 if (activeSkillVisual) { activeSkillVisual.life -= dt; if (activeSkillVisual.life <= 0) activeSkillVisual = null; }
 if (bird.invuln > 0) bird.invuln = Math.max(0, bird.invuln - dt);
-const gravScale = activeBuffs.glide > 0 ? 0.46 : (activeBuffs.dash > 0 ? 0.25 : 1.0);
+const gravScale = (activeBuffs.glide > 0 ? 0.46 : (activeBuffs.dash > 0 ? 0.25 : 1.0)) * curTS.gravMult;
 const fallCap = activeBuffs.glide > 0 ? 165 : MAX_FALL;
 bird.vy = Math.min(fallCap, bird.vy + GRAVITY * gravScale * dt);
 bird.y += bird.vy * dt;
@@ -2655,7 +2901,14 @@ if (boss) {
 updateSkyBoss(dt, slowFactor);
 if (state !== STATES.PLAYING) return;
 } else {
-islandSpawnTimer -= dt * slowFactor * dashBoost;
+if (curTS.shieldRegen > 0 && !bird.hasArmor && bird.tempShield <= 0) {
+mythicShieldTimer -= dt;
+if (mythicShieldTimer <= 0) {
+bird.hasArmor = true; bird.shieldStyle = "worldTree"; mythicShieldTimer = curTS.shieldRegen;
+SFX.orb(); updateHudBadges(); addPopup(bird.x + 12, bird.y - 24, "🛡️ MYTHIC AEGIS!", "#86efac", 1.1);
+}
+}
+islandSpawnTimer -= dt * slowFactor * dashBoost * (1 + (curTS.speedMult - 1) * 0.55);
 if (islandSpawnTimer <= 0) { spawnFloatingIslandSet(); islandSpawnTimer = ISLAND_INTERVAL; }
 creatureSpawnTimer -= dt * slowFactor;
 if (creatureSpawnTimer <= 0) { spawnSkyCreature(); creatureSpawnTimer = 3.1 + Math.random() * 2.0; }
@@ -2727,6 +2980,24 @@ for (let c = creatures.length - 1; c >= 0; c--) {
 const cr = creatures[c]; if (cr && (Math.abs(cr.y - ly1) < 28 || Math.abs(cr.y - ly2) < 28)) { if (killCreatureAt(c, ef.bonus, "#22d3ee")) fxKilled++; }
 }
 if (boss && ef.bossTick <= 0 && (Math.abs(boss.y - ly1) < 40 || Math.abs(boss.y - ly2) < 40)) { damageBoss(14); ef.bossTick = 0.26; }
+} else if (ef.kind === "aquaLance") {
+ctx.globalAlpha = a * 0.95; ctx.translate(ef.x, ef.y);
+const lg = ctx.createLinearGradient(-75, 0, 45, 0); lg.addColorStop(0, "rgba(56,189,248,0)"); lg.addColorStop(0.55, "#0284c7"); lg.addColorStop(1, "#ffffff");
+ctx.fillStyle = lg; ctx.beginPath(); ctx.moveTo(46, 0); ctx.lineTo(-10, -16); ctx.lineTo(-78, 0); ctx.lineTo(-10, 16); ctx.closePath(); ctx.fill();
+} else if (ef.kind === "maelstrom") {
+ctx.globalAlpha = a * 0.85;
+for (let tw = 0; tw < 2; tw++) {
+const tx = ef.x + tw * 58;
+const mg = ctx.createLinearGradient(tx - 26, 0, tx + 26, 0); mg.addColorStop(0, "rgba(56,189,248,0)"); mg.addColorStop(0.5, "rgba(186,230,253,0.85)"); mg.addColorStop(1, "rgba(56,189,248,0)");
+ctx.fillStyle = mg; ctx.beginPath(); ctx.moveTo(tx - 34, 0); ctx.lineTo(tx + 34, 0); ctx.lineTo(tx + 12, PLAY_H); ctx.lineTo(tx - 12, PLAY_H); ctx.closePath(); ctx.fill();
+}
+} else if (ef.kind === "mirrorSwan") {
+ctx.save(); ctx.globalAlpha = 0.82; ctx.translate(bird.x + 8, Math.max(45, bird.y - 44));
+renderAnimeBird(ctx, getSkin("swan"), false, bird.wingCycle + 1.2, 0.2, 0, false, timeElapsed, 0, false);
+ctx.restore();
+} else if (ef.kind === "swanLake") {
+ctx.globalAlpha = a * 0.52;
+for (let r = 0; r < 4; r++) { ctx.strokeStyle = "#e0f2fe"; ctx.lineWidth = 3; ctx.beginPath(); ctx.ellipse(WORLD_W / 2, PLAY_H * 0.55, (1 - ef.life / ef.maxLife) * 260 + r * 35, 38 + r * 14, 0, 0, Math.PI * 2); ctx.stroke(); }
 } else if (ef.kind === "blackHole") {
 coins.forEach(cn => { const dx = ef.x - cn.x, dy = ef.y - cn.y, d = Math.hypot(dx, dy); if (d < 220 && d > 1) { cn.x += (dx / d) * 320 * dt; cn.y += (dy / d) * 320 * dt; } });
 for (let c = creatures.length - 1; c >= 0; c--) {
@@ -2747,6 +3018,24 @@ bossOrbs.splice(bi, 1);
 }
 }
 if (boss && ef.bossTick <= 0 && Math.hypot(boss.x - bird.x, boss.y - bird.y) < 95) { damageBoss(14); ef.bossTick = 0.32; }
+} else if (ef.kind === "aquaLance") {
+ef.x += ef.vx * dt;
+for (let c = creatures.length - 1; c >= 0; c--) { if (creatures[c] && Math.abs(creatures[c].x - ef.x) < 55 && Math.abs(creatures[c].y - ef.y) < 34) { if (killCreatureAt(c, ef.bonus, "#38bdf8")) fxKilled++; } }
+if (boss && ef.bossTick <= 0 && Math.abs(boss.x - ef.x) < 62 && Math.abs(boss.y - ef.y) < 52) { damageBoss(26); ef.bossTick = 0.24; }
+} else if (ef.kind === "maelstrom") {
+ef.x += ef.vx * dt;
+for (let c = creatures.length - 1; c >= 0; c--) { if (creatures[c] && Math.abs(creatures[c].x - ef.x) < 54) { if (killCreatureAt(c, ef.bonus, "#7dd3fc")) fxKilled++; } }
+if (boss && ef.bossTick <= 0 && Math.abs(boss.x - ef.x) < 68) { damageBoss(18); ef.bossTick = 0.26; }
+} else if (ef.kind === "mirrorSwan") {
+ef.fireCd -= dt;
+if (ef.fireCd <= 0) {
+ef.fireCd = 0.42;
+projectiles.push({ kind: "homingStar", x: bird.x + 12, y: Math.max(45, bird.y - 42), vx: 380, vy: 0, r: 8, rot: 0, color: "#bae6fd", bonus: ef.bonus, dmg: 12, life: 1.5 });
+}
+} else if (ef.kind === "leafCyclone" && Math.random() < dt * 28) {
+feathers.push({ x: WORLD_W + 10, y: Math.random() * PLAY_H, vx: -200 - Math.random() * 80, vy: 25 + Math.random() * 35, len: 8, color: Math.random() < 0.5 ? "#4ade80" : "#fde047", swayPhase: Math.random() * 6.28, swaySpeed: 6, rot: 0, life: 1.3, maxLife: 1.3, isPetal: true });
+} else if (ef.kind === "pollenMist" && Math.random() < dt * 24) {
+particles.push({ x: Math.random() * WORLD_W, y: Math.random() * PLAY_H, vx: -60, vy: -15, size: 2.5, color: "#fef08a", life: 0.7, maxLife: 0.7, gravity: 0, rot: 0, vrot: 4 });
 } else if (ef.kind === "cherryStorm" && Math.random() < dt * 35) {
 feathers.push({ x: WORLD_W + 10, y: Math.random() * PLAY_H, vx: -220 - Math.random() * 90, vy: 40 + Math.random() * 45, len: 8, color: Math.random() < 0.5 ? "#f9a8d4" : "#ffffff", swayPhase: Math.random() * 6.28, swaySpeed: 6, rot: 0, life: 1.4, maxLife: 1.4, isPetal: true });
 }
@@ -2774,15 +3063,16 @@ pr.vx += (dx / d) * 900 * dt; pr.vy += (dy / d) * 900 * dt;
 const spd = Math.hypot(pr.vx, pr.vy); if (spd > 430) { pr.vx = (pr.vx / spd) * 430; pr.vy = (pr.vy / spd) * 430; }
 }
 }
-pr.x += pr.vx * dt; pr.y += pr.vy * dt; pr.rot += dt * 10; pr.life -= dt;
+if (pr.bounce) { pr.vy += 420 * dt; if (pr.y > PLAY_H - 14) { pr.y = PLAY_H - 14; pr.vy = -Math.abs(pr.vy) * 0.85; } if (pr.y < 18) { pr.y = 18; pr.vy = Math.abs(pr.vy); } } pr.x += pr.vx * dt; pr.y += pr.vy * dt; pr.rot += dt * 10; pr.life -= dt;
 clearCreaturesInRadius(pr.x, pr.y, pr.r + 20, pr.bonus, pr.color);
 if (boss && Math.hypot(pr.x - boss.x, pr.y - boss.y) < 52) { damageBoss(pr.dmg || 14); pr.life = 0; }
 if (pr.life <= 0 || pr.x > WORLD_W + 50 || pr.y > PLAY_H + 40) projectiles.splice(i, 1);
 }
-const magR = activeBuffs.hyperMagnet > 0 ? 260 : (runPowerMagnet ? 135 : 0);
-const magPull = activeBuffs.hyperMagnet > 0 ? 540 : 320;
+const baseMag = Math.max(runPowerMagnet ? 135 : 0, curTS.magnetR || 0);
+const magR = activeBuffs.hyperMagnet > 0 ? 270 : baseMag;
+const magPull = activeBuffs.hyperMagnet > 0 ? 550 : 340;
 const cMult = (runPowerDouble ? 2 : 1) * (activeBuffs.surge > 0 ? 2 : 1);
-const fortChance = (save.upgrades.fortune || 0) * 0.18;
+const fortChance = (save.upgrades.fortune || 0) * 0.18 + (curTS.coinBonus || 0);
 for (let i = coins.length - 1; i >= 0; i--) {
 const c = coins[i]; c.x -= worldSpeed * dt; c.phase += dt * 7;
 const dx = bird.x - c.x, dy = bird.y - c.y, dist = Math.hypot(dx, dy);
@@ -3119,7 +3409,12 @@ else if (av.kind === "mahoujin") { ctx.rotate(timeElapsed * 2.4); ctx.strokeStyl
 else if (av.kind === "tempestRing") { ctx.rotate(-timeElapsed * 4); ctx.strokeStyle = "#38bdf8"; ctx.lineWidth = 3; ctx.setLineDash([12, 8]); ctx.beginPath(); ctx.arc(0, 0, 36, 0, Math.PI * 2); ctx.stroke(); ctx.setLineDash([]); }
 else if (av.kind === "giantAngelWings") { const wf = Math.sin(timeElapsed * 9) * 10; ctx.fillStyle = "rgba(254,249,195,0.45)"; ctx.strokeStyle = "#ffffff"; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(-4, 0); ctx.quadraticCurveTo(-24, -56 + wf, -64, -36 + wf); ctx.quadraticCurveTo(-40, -6, -4, 6); ctx.closePath(); ctx.fill(); ctx.stroke(); ctx.beginPath(); ctx.moveTo(-4, 4); ctx.quadraticCurveTo(-24, 56 - wf, -60, 38 - wf); ctx.quadraticCurveTo(-38, 12, -4, 0); ctx.closePath(); ctx.fill(); ctx.stroke(); }
 else if (av.kind === "solarComet") { const cg = ctx.createRadialGradient(8, 0, 6, 0, 0, 44); cg.addColorStop(0, "#ffffff"); cg.addColorStop(0.45, "rgba(250,204,21,0.7)"); cg.addColorStop(1, "rgba(239,68,68,0)"); ctx.fillStyle = cg; ctx.beginPath(); ctx.arc(4, 0, 44, 0, Math.PI * 2); ctx.fill(); ctx.strokeStyle = "rgba(254,240,138,0.85)"; ctx.lineWidth = 2; for (let s = -2; s <= 2; s++) { ctx.beginPath(); ctx.moveTo(-16, s * 11); ctx.lineTo(-55 - Math.random() * 20, s * 11); ctx.stroke(); } }
-else if (av.kind === "silverBlades") {
+else if (av.kind === "astralDome") {
+ctx.rotate(timeElapsed * 1.8);
+const dg = ctx.createRadialGradient(0, 0, 12, 0, 0, 48); dg.addColorStop(0, "rgba(255,255,255,0.12)"); dg.addColorStop(0.75, "rgba(232,121,249,0.28)"); dg.addColorStop(1, "rgba(56,189,248,0.65)");
+ctx.fillStyle = dg; ctx.strokeStyle = "#fef08a"; ctx.lineWidth = 2.2; ctx.beginPath(); ctx.arc(0, 0, 46, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+for (let k = 0; k < 6; k++) { const ang = k * Math.PI / 3; ctx.fillStyle = "#ffffff"; ctx.beginPath(); ctx.arc(Math.cos(ang) * 46, Math.sin(ang) * 46, 2.8, 0, Math.PI * 2); ctx.fill(); }
+} else if (av.kind === "silverBlades") {
 for (let k = 0; k < 4; k++) {
 const a = timeElapsed * 5.2 + k * (Math.PI / 2);
 ctx.save(); ctx.rotate(a); ctx.translate(46, 0);
@@ -3180,7 +3475,14 @@ ctx.save(); ctx.translate(pr.x, pr.y);
 if (pr.kind === "crescent") { ctx.rotate(pr.rot); ctx.strokeStyle = "#ef4444"; ctx.lineWidth = 4.5; ctx.lineCap = "round"; ctx.beginPath(); ctx.arc(0, 0, pr.r, -1.1, 1.1); ctx.stroke(); ctx.strokeStyle = "#ffffff"; ctx.lineWidth = 1.8; ctx.beginPath(); ctx.arc(2, 0, pr.r - 2, -0.9, 0.9); ctx.stroke(); }
 else if (pr.kind === "prismPlume") { ctx.rotate(Math.atan2(pr.vy, pr.vx)); ctx.fillStyle = pr.color; ctx.beginPath(); ctx.ellipse(0, 0, 14, 5, 0, 0, Math.PI * 2); ctx.fill(); ctx.fillStyle = "#fef08a"; ctx.beginPath(); ctx.arc(5, 0, 2.6, 0, Math.PI * 2); ctx.fill(); }
 else if (pr.kind === "homingStar") { ctx.rotate(pr.rot); ctx.fillStyle = pr.color; ctx.beginPath(); for (let k = 0; k < 8; k++) { const r = k % 2 === 0 ? pr.r : pr.r * 0.42, a = k * Math.PI / 4; if (k === 0) ctx.moveTo(Math.cos(a) * r, Math.sin(a) * r); else ctx.lineTo(Math.cos(a) * r, Math.sin(a) * r); } ctx.closePath(); ctx.fill(); ctx.fillStyle = "#ffffff"; ctx.beginPath(); ctx.arc(0, 0, 3, 0, Math.PI * 2); ctx.fill(); }
-else if (pr.kind === "meteor") { ctx.strokeStyle = pr.color; ctx.lineWidth = 4; ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(24, -55); ctx.stroke(); ctx.fillStyle = "#ffffff"; ctx.beginPath(); ctx.arc(0, 0, pr.r * 0.7, 0, Math.PI * 2); ctx.fill(); }
+else if (pr.kind === "starSword") {
+ctx.fillStyle = pr.color; ctx.strokeStyle = "#ffffff"; ctx.lineWidth = 1.6;
+ctx.beginPath(); ctx.moveTo(0, 18); ctx.lineTo(5, -8); ctx.lineTo(0, -18); ctx.lineTo(-5, -8); ctx.closePath(); ctx.fill(); ctx.stroke();
+ctx.fillStyle = "#fef08a"; ctx.fillRect(-8, -11, 16, 3);
+} else if (pr.kind === "fruitOrb") {
+ctx.fillStyle = pr.color; ctx.strokeStyle = "#ffffff"; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(0, 0, pr.r, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+ctx.fillStyle = "#4ade80"; ctx.beginPath(); ctx.ellipse(2, -pr.r, 4, 2, -0.4, 0, Math.PI * 2); ctx.fill();
+} else if (pr.kind === "meteor") { ctx.strokeStyle = pr.color; ctx.lineWidth = 4; ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(24, -55); ctx.stroke(); ctx.fillStyle = "#ffffff"; ctx.beginPath(); ctx.arc(0, 0, pr.r * 0.7, 0, Math.PI * 2); ctx.fill(); }
 else { ctx.fillStyle = pr.color; ctx.beginPath(); ctx.arc(0, 0, pr.r, 0, Math.PI * 2); ctx.fill(); ctx.fillStyle = "#ffffff"; ctx.beginPath(); ctx.arc(2, 0, pr.r * 0.45, 0, Math.PI * 2); ctx.fill(); }
 ctx.restore();
 });
@@ -3191,7 +3493,7 @@ if (sk.companion) {
 drawSpiritCompanion(ctx, sk.companion, compState[0].x, compState[0].y, timeElapsed, 0, awakened);
 if (sk.tier === "legendary" || sk.tier === "mythical") drawSpiritCompanion(ctx, sk.companion, compState[1].x, compState[1].y, timeElapsed, 1, awakened);
 }
-ctx.save(); ctx.translate(bird.x, bird.y); ctx.rotate(bird.rot);
+ctx.save(); ctx.translate(bird.x, bird.y); if (state === STATES.MENU) ctx.scale(1.42, 1.42); ctx.rotate(bird.rot);
 if (bird.invuln > 0 && activeBuffs.dash <= 0 && Math.floor(bird.invuln * 18) % 2 === 0) ctx.globalAlpha = 0.45;
 if (activeBuffs.phase > 0) ctx.globalAlpha = 0.72;
 renderAnimeBird(ctx, sk, (bird.hasArmor || bird.tempShield > 0), bird.wingCycle, bird.flapBoost, bird.smearTimer / 0.16, bird.blinkDur > 0, timeElapsed, bird.vy, awakened);
@@ -3259,6 +3561,12 @@ const pt = (e.touches && e.touches[0]) ? e.touches[0] : e;
 const wx = ((pt.clientX - rect.left) / Math.max(1, rect.width)) * WORLD_W;
 const wy = ((pt.clientY - rect.top) / Math.max(1, rect.height)) * WORLD_H;
 handleGardenTap(wx, wy);
+} else if (state === STATES.MENU) {
+const sk = getSkin(save.equippedSkin);
+bird.flapBoost = 1.0; bird.smearTimer = 0.18;
+SFX.flap(sk); spawnFlapFeathers(sk, 6);
+spawnParticles(bird.x, bird.y, sk.featherColors, 10, 110, false);
+shockwaves.push({ x: bird.x, y: bird.y, r: 10, maxR: 54, color: "rgba(255,255,255,0.65)", life: 0.35, maxLife: 0.35 });
 } else if (state === STATES.READY || state === STATES.PLAYING) {
 if (e && e.cancelable) e.preventDefault();
 flap();
@@ -3290,6 +3598,10 @@ const el = document.getElementById(id); if (!el) return;
 el.addEventListener("click", e => { e.stopPropagation(); unlockAudio(); el.blur(); fn(); });
 }
 bindBtn("btn-play", startNewRun);
+bindBtn("btn-menu-quests", () => {
+const dr = document.getElementById("menu-quests-drawer");
+if (dr) { dr.classList.toggle("hidden"); if (!dr.classList.contains("hidden")) renderQuestsBox(elMenuQuests); }
+});
 bindBtn("btn-garden", () => showScreen(STATES.GARDEN));
 bindBtn("btn-go-garden", () => showScreen(STATES.GARDEN));
 bindBtn("btn-garden-back", () => { gardenDecorOpen = false; elGardenDecorPanel.classList.add("hidden"); showScreen(STATES.MENU); });
